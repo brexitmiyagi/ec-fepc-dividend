@@ -1,6 +1,6 @@
 # ec-fepc-dividend
 
-Data and code behind my Seeking Alpha piece on Ecopetrol (EC), "The March Dividend Is A Debt Settlement, And The Price Still Needs $97 Oil", and a companion note on Colombia's fuel subsidy. SELL, value about $10.65 an ADS, written 28 November 2026.
+Data and code behind my Seeking Alpha piece on Ecopetrol (EC), "Sell Into A March Dividend That Is Really A Debt Settlement", and a companion note on Colombia's fuel subsidy. SELL, value about $10.65 an ADS, written 28 November 2026.
 
 The short version. The March dividend is the Nation's vote: it cast 90.9% of the shares present in March 2026, and the occasional reserve is released and re-voted every year. The Treasury budgets COP 231 a share. In 2022, 2023 and 2024, when the fuel fund (FEPC) owed Ecopetrol a lot, the meeting added an extraordinary dividend and netted the Nation's share against the fund. Netting the 2026 balance in full means about COP 284 to 308 a share. That cheque comes out of a receivable already on the balance sheet: neutral at book, worth about 15 to 16 cents an ADS to a minority holder at market. On a sum of the parts at peer EV/EBITDA, with the receivable added back, the price needs Brent at about $97 in 2027 and $87 in 2028; the CME strip is $84 and $74.
 
@@ -14,6 +14,9 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 
 ## What each script backs
 
+- `multiples_and_nav.py`: the oil EV/EBITDA the price implies (about 2.9x), value and rating at 2.4x to 4.0x against the European median (3.7x), and a proved-reserves value from the 20-F standardized measure repriced to the strip with the oil surtax.
+- `dividend_event_study.py`: EC against ILF and BNO from each board dividend proposal to the ex-date and for 20 days after, 2022-2026.
+- `pair_trade.py`: short EC against Petrobras or the Brent fund, hedge ratios, correlation, what risk is left and the dividend carry.
 - `reserve_and_netting.py`: who decides the dividend (the March 2026 vote, the reserve released and re-voted, art. 155 and 454 of the Commercial Code), the 2022-2026 dividend against the fund balance, and the dividend that would net the 2026 balance in full.
 - `november_drop.py`: EC's fall from 13 to 19 November split into US market, Latin America, oil and what's left, with down-day betas and the ADR against the local share.
 - `diesel_users.py`: why El Nino diesel for grid power plants doesn't enter the fund, and what share of fund diesel the government's targeted reform assumes private and official vehicles burn.
@@ -82,6 +85,9 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 
 ## Things to be careful with
 
+- The reserves value scales SEC per-barrel revenue with Brent and holds per-barrel costs in dollars. It ignores probable reserves and Brava, and the SEC cost lines may not match the pipeline tariffs in the parts. I show it with and without a 30% haircut.
+- Forward EV/EBITDA multiples are Seeking Alpha's FY1 figures on 28 Nov 2026; I apply them to my 2027 EBITDA.
+- The event study has six events, two of them without an extraordinary dividend, and June 2022 overlaps the presidential runoff. It's a pattern, not a law.
 - The 79% Ecopetrol share of the fund balance is from June 2026 (Q2 call). The full-netting dividend (COP 284-308) uses it for the year-end balance.
 - The November decomposition is a regression on six months of daily data. The residual (4.5 to 7.4 points) is consistent with Colombia-specific risk that week, but I can't prove the cause.
 - The thermal-diesel point rests on the rules (Decree 1073 of 2015, Decree 0763 of 2024), not on SICOM data by user, which isn't public.
@@ -121,6 +127,8 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 
 ## Corrections
 
+- 2022's dividend was COP 243 ordinary plus 37 extraordinary voted in March, plus 168 from the reserve in June (205 extraordinary in all). I had written 280 ordinary and 168 extraordinary.
+- Robustness added: the SELL holds at Petrobras/YPF multiples and on proved reserves, but turns HOLD at 3.0x and BUY at the European median (multiples_and_nav.py). The piece now says so.
 - The parts valuation subtracted end-2026 net debt but never added back what the fuel fund owes Ecopetrol. It now adds the year-end receivable (COP 13.1 to 14.2 tn on my index) at face less a year at the 12.25% policy rate, $1.69 an ADS. Value $8.96 -> $10.65 (range $10.58-10.72), return with the March dividend -24.1% -> -11.5%, Brent the price needs $104/$94 -> $97/$87, HOLD line $101/$91 -> $94/$84. Still SELL at a 10%, 11.9% and 14% cost of equity. The Excel shows $10.62 because its parts central is the rounded 8.93.
 - The note said a netted dividend leaves minorities no better off. That's true at book. At market, where the receivable is worth less than face, full netting is worth about COP 28-30 a share, 15-16 cents an ADS, to a minority holder (reserve_and_netting.py).
 - The occasional reserve was COP 21.1 trillion in the company's proposal. The meeting voted COP 20.7 trillion (the ministry took 0.45 tn of it into the dividend), about COP 503 a share, not 514.
