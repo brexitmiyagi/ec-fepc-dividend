@@ -1,0 +1,20 @@
+scenario                       odds    value $/ADS   return incl. March
+2.4x, strip -15               25.7%      7.04        -38.3%
+2.4x, strip +0               17.3%     10.70        -11.2%
+2.4x, strip +15               22.0%     14.35        +15.9%
+3.0x, strip -15               13.9%      9.20        -22.3%
+3.0x, strip +0                9.3%     13.78        +11.7%
+3.0x, strip +15               11.8%     18.35        +45.6%
+probability-weighted value $11.55, -4.9% with the March dividend
+
+bull pieces on the 2.4x strip value of $10.70:
+  refining at Q3 2026's record $45.6/bbl margin all 2027 (my strip margin $25.8): EBITDA 9.5 -> 19.3 tn, +$3.26
+  ISA sold at a 30% control premium: +$0.61
+  multiple 3.0x: +$3.08; Brent strip +$15: +$3.65
+  all together (3.0x, +$15, record refining, ISA sale): $23.02, +80.2%
+
+peso sensitivity (2.4x, strip): peso vs today's forward path, net debt in pesos / net debt in dollars
+  peso x0.9 (COP 3,149 today): $9.26 / $10.34
+  peso x1.0 (COP 3,498 today): $10.70 / $10.70
+  peso x1.1 (COP 3,848 today): $11.88 / $11.00
+  peso x1.2 (COP 4,198 today): $12.87 / $11.24

@@ -1,0 +1,15 @@
+year   EC EV/EBITDA   PBR EV/EBITDA   EC / PBR
+2016    6.13           8.76           0.70
+2017    5.20           6.46           0.81
+2018    4.64           5.31           0.87
+2019    5.72           5.13           1.12
+2020    8.26           6.38           1.30
+2021    5.22           2.39           2.18   (ISA consolidated)
+2022    3.19           1.59           2.01   (ISA consolidated)
+2023    3.81           2.97           1.28   (ISA consolidated)
+2024    3.80           3.51           1.08   (ISA consolidated)
+
+EC/PBR ratio: 2016-2020 average 0.96 (range 0.70-1.30); 2021-2024 with ISA average 1.64 (range 1.08-2.18); today on Seeking Alpha's trailing basis 1.33
+forward, oil business only: EC implied 2.94x vs PBR 2.43x = 1.21
+groups (forward): state-controlled, sub-investment-grade sovereign (PBR, YPF) median 2.39; European majors (Shell, Total, BP, Eni) median 3.71; Equinor 1.62 sits apart (Norway's special petroleum tax). Seven companies is too few for a regression with three or four drivers, so I use the groups and Ecopetrol's own history.
+fair oil multiple from history: Petrobras 2.43 x 2016-2020 average ratio 0.96 = 2.33x; at the top of that range (1.30) 3.15x

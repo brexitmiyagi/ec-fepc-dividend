@@ -1,0 +1,10 @@
+event        extraordinary   run-up abnormal (t)   post-ex abnormal (t)
+2022 March   yes              +14.2% (+1.75)       -10.2% (-1.59)
+2022 June    yes              -24.6% (-3.87)        -7.7% (-1.08)
+2023         yes               +7.9% (+0.54)        -1.6% (-0.15)
+2024         yes              +12.8% (+1.57)        +0.1% (+0.01)
+2025         no                +6.2% (+0.77)       -13.4% (-1.68)
+2026         no               -10.0% (-0.96)       +17.6% (+2.29)
+
+extraordinary events: run-up positive in 3 of 4 (the miss is June 2022, the runoff); post-ex negative in 3 of 4, but only 2022's two are more than a point; average post-ex -4.8%
+four events: a pattern worth trading around, not a law

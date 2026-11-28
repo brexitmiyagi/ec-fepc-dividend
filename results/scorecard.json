@@ -128,13 +128,14 @@
  },
  {
   "id": "c12",
-  "call": "EC lags the iShares Latin America 40 ETF (ILF) over the 20 trading days after the April 2027 ex-date",
-  "probability": 0.65,
+  "call": "EC beats the iShares Latin America 40 ETF (ILF) from two days after the March 2027 board dividend proposal to the day before the ex-date",
+  "probability": 0.6,
   "made": "2026-11-28",
-  "resolves": "2027-05-31",
+  "resolves": "2027-04-30",
   "checked_against": "Seeking Alpha closes, EC and ILF (dividend_event_study.py method)",
   "status": "open",
   "outcome": "",
-  "brier": null
+  "brier": null,
+  "note": "Revised before publication: the market-adjusted event study supports the run-up (3 of 4) more than the post-ex lag"
  }
 ]
