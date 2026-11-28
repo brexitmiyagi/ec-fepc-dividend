@@ -1,4 +1,4 @@
-# A point forecast for the March 2027 dividend, with a distribution, from three pieces:
+# A forecast for the March 2027 dividend, as a distribution, from three pieces:
 # 1) 2026 profit to shareholders: anywhere between Q4 = Q3 again (COP 18.47 tn) and Q4 = Q2 again
 #    (COP 19.81 tn), uniform (dividend_scenarios.py).
 # 2) the ordinary payout: drawn with equal weight from the five ordinary payouts since 2022 (on profit
@@ -34,7 +34,11 @@ mean = sum(draws)/N
 L = ["ordinary payouts used (share of profit to shareholders): " + ', '.join(f"{y} {p:.0%}" for y, p in zip(list(ORD_DPS) + ['budget'], payouts))]
 L.append(f"netting odds {P_NET:.0%}; if netted, share of what's owed: all (2023) or two-thirds (2024), 50/50")
 L.append('')
-L.append(f"point forecast (median): COP {q(0.5):.0f} a share; mean COP {mean:.0f}")
+hi = [d for d in draws if d >= 280]; lo = [d for d in draws if d < 280]
+L.append(f"the distribution has two humps, so I don't give a single number (the mean, COP {mean:.0f}, sits where almost nothing lands):")
+L.append(f"  high: a payout like 2022, 2023 or 2025 (about 64%), or a top-up to net Ecopetrol S.A.'s whole share; both land here: {len(hi)/N:.0%}, COP {hi[len(hi)//10]:.0f} to {hi[9*len(hi)//10]:.0f} (10th-90th)")
+L.append(f"  low: a payout like 2024, 2026 or the budget's (47-54%) and no top-up: {len(lo)/N:.0%}, COP {lo[len(lo)//10]:.0f} to {lo[9*len(lo)//10]:.0f} (10th-90th)")
+L.append(f"  share of outcomes between COP 265 and 285: {sum(265 <= d < 285 for d in draws)/N:.0%}")
 L.append(f"10th-90th percentile: COP {q(0.1):.0f} to {q(0.9):.0f}; 25th-75th: COP {q(0.25):.0f} to {q(0.75):.0f}")
 for lvl in (200, 231, 260, 284, 308):
     L.append(f"P(dividend > COP {lvl}) = {sum(d > lvl for d in draws)/N:.0%}")
