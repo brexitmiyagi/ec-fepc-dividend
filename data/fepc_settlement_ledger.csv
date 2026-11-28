@@ -1,0 +1,23 @@
+date,event,period_covered,entity,resolution,instrument,amount_cop_bn,source
+2022-06-30,dividend paid incl. extraordinary COP 168/share from the occasional reserve at MHCP request,2021 balance,Ecopetrol S.A.,,dividend (extraordinary),,"Ecopetrol 2Q22 results: extraordinary dividend paid 'in response to a request from the MHCP within the framework of the agreement for the payment of the outstanding account receivable' from the FEPC"
+2023-12-21,Nation's whole 2022-profit dividend (COP 487 ordinary + 106 extraordinary per share) offset against FEPC,2022 balance,Ecopetrol S.A.,,dividend offset,21576.179,"2025 20-F section 6.1: 'the total dividend payment was offset against the accounts receivable from the FEPC for the amount of COP 21,576,179 million'"
+2024-04-01,net position liquidated,1Q23,Ecopetrol S.A.,MME 00297,liquidation,6305.038,2025 20-F (Regulation of refining: FEPC)
+2024-04-01,net position liquidated,1Q23,Reficar,MME 00296,liquidation,1534.915,2025 20-F
+2024-06-08,net position liquidated,2Q23,Ecopetrol S.A.,MME 0540,liquidation,4109.055,2025 20-F
+2024-06-08,net position liquidated,2Q23,Reficar,MME 00541,liquidation,1008.291,2025 20-F
+2024-09-10,net position liquidated,3Q23,Ecopetrol S.A.,MME 01012,liquidation,3749.512,2025 20-F
+2024-09-10,net position liquidated,3Q23,Reficar,MME 01011,liquidation,965.951,2025 20-F
+2024-11-15,net position liquidated,4Q23,Ecopetrol S.A.,MME 01507,liquidation,2286.216,2025 20-F
+2024-11-15,net position liquidated,4Q23,Reficar,MME 01508,liquidation,555.059,2025 20-F
+2024-12-31,Nation's 2023-profit dividend (COP 278 ordinary + 34 extraordinary per share) partly offset against FEPC,2023 balance,Ecopetrol S.A.,,dividend offset,7352,"2025 20-F 5.2: 'COP 7,352 billion in dividends corresponding to the Nation were offset against the FEPC accounts receivable'; paid 'considering the payment schedule' of the 2023 balance"
+2024-12-31,total 2023 balance collected during 2024 (cash + TES + offset),2023 balance,Group,,mixed,20506,"2025 20-F 5.2: FEPC 'recognized in 2023, which was paid in 2024 in the amount of COP 20,506 billion'"
+2025-03-18,net position liquidated,1Q24,Ecopetrol S.A.,MME 299,liquidation,1727.183,2025 20-F
+2025-03-18,net position liquidated,1Q24,Reficar,MME 300,liquidation,501.868,2025 20-F
+2025-04-25,net position liquidated,2Q-4Q24,Ecopetrol S.A.,MME 544,liquidation,4269.421,2025 20-F
+2025-04-25,net position liquidated,2Q-4Q24,Reficar,MME 543,liquidation,1159.253,2025 20-F
+2025-12-31,2024 balance collected in cash during 2025,2024 balance,Group,,cash,7600,"Ecopetrol 4Q25 results; dividends_and_offsets.csv note"
+2026-03-31,payment ordered for 1Q25 balance (with time-value compensation),1Q25,Ecopetrol S.A. + Reficar,MME 00368 / 00369,agreement,1600,"2025 20-F: agreement of 1 Apr 2026, about COP 1.2 tn Ecopetrol and 0.4 tn Reficar, payment scheduled for December 2026"
+2026-04-30,opportunity cost netted against the Nation's dividend,,Ecopetrol S.A.,,dividend offset,128,"H1 2026 6-K (Art. 85 Law 2559)"
+2026-06-30,payment in short-term TES,2025 balance,Ecopetrol S.A. + Reficar,MHCP 1492,TES,1021,"Portafolio 1 Jul 2026; H1 2026 6-K"
+2026-09-30,payment in TES,3Q-4Q25 balance,Ecopetrol S.A. + Reficar,2225,TES,683.99,"Ecopetrol 6-K 30 Sep 2026: COP 573.108 bn Ecopetrol S.A., 110.882 bn Reficar, 'made through the issuance of Treasury Bonds'; CEO on 3Q26 call: payment for 'third and fourth quarters of 2025'"
+2026-12-15,scheduled payment in TES,1Q25,Ecopetrol S.A. + Reficar,MME 00368 / 00369,TES (scheduled),1555,"H1 2026 6-K note 7: pending 1,555, payment method TES, 12/15/2026"
