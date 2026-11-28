@@ -14,7 +14,9 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 
 ## What each script backs
 
-- `dps_forecast.py`: my point forecast for the March 2027 dividend, with its distribution: profit range, the ordinary payouts since 2022 and the budget's, and netting at my odds and the 2023/2024 precedents. Prints the robustness runs.
+- `sotp_table.py`: the sum of the parts behind the $10.70 base value as one table, my 2026-28 EBITDA and EPS against consensus, the rating bands (SELL below a 6.9% expected return, BUY above 16.9%), the HOLD and BUY prices, and the odds of a 3.0x multiple the price implies (57% just to break even).
+- `credit_check.py`: Ecopetrol's November 2034 notes against Colombia's October bonds. About 320 bp over Treasuries, roughly 75 bp over the Nation interpolated to the same maturity.
+- `dps_forecast.py`: my forecast for the March 2027 dividend as a distribution with two humps (COP 285-305 about two times in three, otherwise 220-255), from: profit range, the ordinary payouts since 2022 and the budget's, and netting at my odds and the 2023/2024 precedents. Prints the robustness runs.
 - `cost_of_delay.py`: what the late payment has cost Ecopetrol since 2021, the balance charged at the 1-year TES zero rate, less the one compensation paid (COP 128 bn in 2026), gross and beyond one quarter's normal lag.
 - `ex_day_check.py`: whether EC falls by more than the dividend on the ex-date. On raw closes it does, on average; after the dividend and the day's market move it doesn't.
 - `h1_receivables_tieout.py`: ties the H1 commentary's COP 13.3 tn to the cash-flow swing and the fund accrual to note 7. Fails loudly if either breaks.
@@ -66,6 +68,9 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 
 ## Sources
 
+- Colombia's October 2026 dollar bonds, SEC term sheets: https://www.sec.gov/Archives/edgar/data/917142/000119312526432368/d136963dfwp.htm , https://www.sec.gov/Archives/edgar/data/917142/000119312526432372/d135929dfwp.htm , https://www.sec.gov/Archives/edgar/data/917142/000119312526432374/d143915dfwp.htm
+- Ecopetrol 7.875% notes due 2034, term sheet filed with the SEC 10 Nov 2026: https://www.sec.gov/Archives/edgar/data/1444406/000110465926124652/tm2628950d2_fwp.htm ; order book from Portafolio, 9 Nov 2026: https://www.portafolio.co/negocios/empresas/ecopetrol-logro-colocar-us-2-000-millones-en-bonos-y-recibio-ofertas-por-us-6-930-millones-record-en-cinco-anos-506032
+- US Treasury daily par yield curve: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve
 - Ecopetrol shareholders' meeting minutes, 27 March 2026 (Acta 050; profit distribution, the ministry's counter-proposal, votes): https://files.ecopetrol.com.co/web/esp/documentos/260327acta-aga050ecp.pdf
 - Ecopetrol, decisions of the extraordinary meeting of 15 September 2026: https://files.ecopetrol.com.co/web/esp/informacion%20relevante/agae-15sep-esp.pdf
 - Ecopetrol Q2 and Q3 2026 earnings call transcripts (Seeking Alpha): https://seekingalpha.com/article/4930152 and https://seekingalpha.com/article/4967936
@@ -138,6 +143,9 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 - Brava's minority holders: the E&P fit is on reported segment EBITDA and I haven't separated what belongs to Brava's other holders.
 
 ## Corrections
+
+- I published the March dividend forecast as a single COP 275. The distribution has two humps and only 1% of outcomes fall between 265 and 285, so 275 was an average of two outcomes, not a forecast. It's now two outcomes with their odds.
+- The piece said a price below about $12 would make me a buyer. On my own bands that's where it becomes a HOLD; BUY is below about $11.
 
 - The README said the H1 6-K's COP 13.3 trillion increase in receivables might mean fund settlements against taxes, making my accrual a floor. It doesn't: 13.3 is the swing in the cash-flow line between H1 2025 and H1 2026, and note 7 gives an H1 accrual of 5,999 bn, which my roll matches.
 - The ex-date drops bigger than the dividend: averaged over six ex-dates the raw drop is 116% of the dividend, but after taking out the day's ILF and Brent moves the unexplained part averages -0.6% with a 3.7% standard deviation (ex_day_check.py). The two big ones fell on 25 April 2023, when Petro asked his cabinet to resign, and on 3 April 2025, the day after the US tariff announcement.
