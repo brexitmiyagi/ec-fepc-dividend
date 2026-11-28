@@ -34,7 +34,7 @@ VOTE = {'company 110': 8.72404226, 'Ministry 121': 90.91514288, 'shareholder 130
 
 # dividend history: year paid, DPS, extraordinary part, receivable at prior year-end, Nation share netted (COP bn)
 HIST = [
-    (2022, 448, 168, 7.8, None),
+    (2022, 448, 205, 7.8, None),   # 37 extraordinary in March, 168 from the reserve in June
     (2023, 593, 106, 26.3, 21576),
     (2024, 312, 34, 20.5, 7352),
     (2025, 214, 0, 7.6, 0),
