@@ -1,5 +1,5 @@
 date,event,period_covered,entity,resolution,instrument,amount_cop_bn,source
-2022-06-30,dividend paid incl. extraordinary COP 168/share from the occasional reserve at MHCP request,2021 balance,Ecopetrol S.A.,,dividend (extraordinary),,"Ecopetrol 2Q22 results: extraordinary dividend paid 'in response to a request from the MHCP within the framework of the agreement for the payment of the outstanding account receivable' from the FEPC"
+2022-06-28,extraordinary COP 168/share from the occasional reserve at MHCP request (on top of 243 ordinary + 37 extraordinary voted in March),2021 balance,Ecopetrol S.A.,,dividend (extraordinary),,"Ecopetrol 2Q22 results: extraordinary dividend paid 'in response to a request from the MHCP within the framework of the agreement for the payment of the outstanding account receivable' from the FEPC"
 2023-12-21,Nation's whole 2022-profit dividend (COP 487 ordinary + 106 extraordinary per share) offset against FEPC,2022 balance,Ecopetrol S.A.,,dividend offset,21576.179,"2025 20-F section 6.1: 'the total dividend payment was offset against the accounts receivable from the FEPC for the amount of COP 21,576,179 million'"
 2024-04-01,net position liquidated,1Q23,Ecopetrol S.A.,MME 00297,liquidation,6305.038,2025 20-F (Regulation of refining: FEPC)
 2024-04-01,net position liquidated,1Q23,Reficar,MME 00296,liquidation,1534.915,2025 20-F

@@ -1,0 +1,9 @@
+ticker,name,ev_ebitda_fy1,ev_ebitda_ttm,source
+PBR,Petrobras,2.43,3.06,"Seeking Alpha metrics API (ev_ebitda_fy1, ev_ebitda), read 28 Nov 2026"
+YPF,YPF,2.35,2.84,"Seeking Alpha metrics API, read 28 Nov 2026"
+SHEL,Shell,3.70,4.59,"Seeking Alpha metrics API, read 28 Nov 2026"
+TTE,TotalEnergies,3.73,4.49,"Seeking Alpha metrics API, read 28 Nov 2026"
+BP,BP,2.70,3.29,"Seeking Alpha metrics API, read 28 Nov 2026"
+E,Eni,4.71,6.21,"Seeking Alpha metrics API, read 28 Nov 2026"
+EQNR,Equinor,1.62,2.03,"Seeking Alpha metrics API, read 28 Nov 2026"
+EC,Ecopetrol (incl. ISA),4.23,4.08,"Seeking Alpha metrics API, read 28 Nov 2026"
