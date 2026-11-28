@@ -14,6 +14,10 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 
 ## What each script backs
 
+- `multiple_history.py`: Ecopetrol's trailing EV/EBITDA against Petrobras at each year-end 2016-2024 from the 20-F XBRL (data/ec_pbr_multiple_history_inputs.csv), the peer groups, and the fair oil multiple that history implies.
+- `scenarios.py`: the probability-weighted value (oil at CME options odds x multiple at 2.4x or 3.0x), the bull case sized piece by piece (record refining margin, ISA sale at a control premium, 3.0x, oil +$15), and value at different pesos with net debt in pesos or dollars.
+- `dividend_event_adjusted.py`: the dividend event study on abnormal returns (EC against its fitted link to ILF and Brent); parameters in data/dividend_event_abnormal_returns.csv.
+- `data/street_ratings_2026_11_28.csv`: Wall Street ratings and targets as Seeking Alpha showed them on 28 Nov 2026.
 - `multiples_and_nav.py`: the oil EV/EBITDA the price implies (about 2.9x), value and rating at 2.4x to 4.0x against the European median (3.7x), and a proved-reserves value from the 20-F standardized measure repriced to the strip with the oil surtax.
 - `dividend_event_study.py`: EC against ILF and BNO from each board dividend proposal to the ex-date and for 20 days after, 2022-2026.
 - `pair_trade.py`: short EC against Petrobras or the Brent fund, hedge ratios, correlation, what risk is left and the dividend carry.
@@ -85,6 +89,9 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 
 ## Things to be careful with
 
+- The EC/Petrobras history is trailing EV/EBITDA on reported numbers, with impairments inside operating profit. From 2021 Ecopetrol includes ISA, so only 2016-2020 is a clean comparison. Today's 1.21 compares the forward oil-only multiple the price implies with Petrobras's forward multiple, which isn't the same basis.
+- The scenario odds on the multiple (65/35) are my judgement. The oil odds are from options.
+- The abnormal returns were fitted in my browser session on Seeking Alpha daily closes; the CSV holds the fitted parameters and sums, not the daily data.
 - The reserves value scales SEC per-barrel revenue with Brent and holds per-barrel costs in dollars. It ignores probable reserves and Brava, and the SEC cost lines may not match the pipeline tariffs in the parts. I show it with and without a 30% haircut.
 - Forward EV/EBITDA multiples are Seeking Alpha's FY1 figures on 28 Nov 2026; I apply them to my 2027 EBITDA.
 - The event study has six events, two of them without an extraordinary dividend, and June 2022 overlaps the presidential runoff. It's a pattern, not a law.
@@ -127,6 +134,8 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 
 ## Corrections
 
+- Headline value moved from a single $10.65 to a probability-weighted $11.55 (scenarios.py). Still SELL at every cost of equity tested.
+- The event study's post-ex-date pattern weakens once EC's link to ILF and Brent is taken out (dividend_event_adjusted.py), so the timing call is now on the run-up into the ex-date, not the drop after it.
 - 2022's dividend was COP 243 ordinary plus 37 extraordinary voted in March, plus 168 from the reserve in June (205 extraordinary in all). I had written 280 ordinary and 168 extraordinary.
 - Robustness added: the SELL holds at Petrobras/YPF multiples and on proved reserves, but turns HOLD at 3.0x and BUY at the European median (multiples_and_nav.py). The piece now says so.
 - The parts valuation subtracted end-2026 net debt but never added back what the fuel fund owes Ecopetrol. It now adds the year-end receivable (COP 13.1 to 14.2 tn on my index) at face less a year at the 12.25% policy rate, $1.69 an ADS. Value $8.96 -> $10.65 (range $10.58-10.72), return with the March dividend -24.1% -> -11.5%, Brent the price needs $104/$94 -> $97/$87, HOLD line $101/$91 -> $94/$84. Still SELL at a 10%, 11.9% and 14% cost of equity. The Excel shows $10.62 because its parts central is the rounded 8.93.
