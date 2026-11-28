@@ -1,0 +1,5 @@
+issuer,security,pricing_date,maturity,coupon,yield_to_maturity,benchmark_ust,benchmark_yield,spread_bp,book_usd_m,size_usd_m,source
+Republic of Colombia,7.000% 2032,2026-10-26,2032-01-29,7.000,7.050,UST 5.000% Sep 2031,4.824,222.6,,2200,"SEC FWP 0001193125-26-432368 (term sheet)"
+Republic of Colombia,7.625% 2037,2026-10-26,2037-01-29,7.625,7.650,UST 4.625% Aug 2036,4.988,266.2,,2000,"SEC FWP 0001193125-26-432372"
+Republic of Colombia,8.125% 2056,2026-10-26,2056-10-29,8.125,8.150,UST 5.000% May 2056,5.304,284.6,,1000,"SEC FWP 0001193125-26-432374"
+Ecopetrol S.A.,7.875% 2034,2026-11-09,2034-11-12,7.875,7.980,UST 4.875% Oct 2033,,,6930,2000,"SEC FWP 0001104659-26-124652, terms as of 9 Nov 2026 (no spread stated); book from Portafolio/El Heraldo 9-10 Nov 2026 quoting Ecopetrol"
