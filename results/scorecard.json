@@ -49,7 +49,7 @@
  {
   "id": "c5",
   "call": "The March 2027 dividend is above the Treasury's budgeted COP 231 a share",
-  "probability": 0.6,
+  "probability": 0.75,
   "made": "2026-11-28",
   "resolves": "2027-03-31",
   "checked_against": "Ecopetrol shareholders\u2019 meeting",
@@ -57,7 +57,7 @@
   "outcome": "",
   "brier": null,
   "linked_with": "c5/c11 scored as one: both depend on how the Nation settles the fund in March",
-  "note": "Revised before publication from \"between COP 200 and 280 (65%)\" after the 2022-2024 netting precedent"
+  "note": "raised from 60% before publication: dps_forecast.py gives 83% (66-85% across robustness runs)"
  },
  {
   "id": "c6",
@@ -94,7 +94,7 @@
  },
  {
   "id": "c9",
-  "call": "Ecopetrol (EC) returns less than 6.9% including dividends over 12 months from $13.48 (SELL, value about $9)",
+  "call": "Ecopetrol (EC) returns less than 6.9% including dividends over 12 months from $13.48 (SELL, probability-weighted value about $11.55)",
   "probability": 0.65,
   "made": "2026-11-28",
   "resolves": "2027-11-28",
@@ -137,5 +137,19 @@
   "outcome": "",
   "brier": null,
   "note": "Revised before publication: the market-adjusted event study supports the run-up (3 of 4) more than the post-ex lag"
+ },
+ {
+  "id": "c13",
+  "call": "The March 2027 dividend is between COP 225 and 305 a share (point forecast COP 275, dps_forecast.py)",
+  "probability": 0.8,
+  "made": "2026-11-28",
+  "resolves": "2027-03-31",
+  "checked_against": "Ecopetrol shareholders' meeting",
+  "status": "open",
+  "outcome": "",
+  "brier": null,
+  "linked_with": "c5/c11/c13 move together, count once",
+  "point_forecast_cop": 275,
+  "abs_error": null
  }
 ]

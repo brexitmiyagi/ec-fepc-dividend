@@ -1,0 +1,14 @@
+period                 avg balance (tn)  1y TES zero   carry cost (tn)   beyond one quarter's lag (tn)
+2021-12-31 to 2022-12-31    17.05             9.43%         1.61              0.99
+2022-12-31 to 2023-12-31    23.40            10.81%         2.53              1.82
+2023-12-31 to 2024-12-31    14.05             9.10%         1.28              0.81
+2024-12-31 to 2025-12-31     5.30             9.43%         0.50              0.32
+2025-12-31 to 2026-06-30     5.50            12.70%         0.35              0.22
+2026-06-30 to 2026-09-30     9.70            12.30%         0.30              0.21
+
+total Dec 2021 to Sep 2026: 6.56 tn gross, 4.37 tn beyond a quarter's lag
+explicit compensation received: 0.128 tn (2026 only) -> uncompensated 6.43 tn gross, 4.24 tn beyond a quarter
+minorities own 11.51%: their share of the uncompensated cost 0.74 tn gross, 0.49 tn beyond a quarter
+per share COP 156 gross, COP 103 beyond a quarter
+the 2026 compensation as a rate: 11.6% a year on COP 1.555 tn over 258 days, against a 1y TES zero of about 12.7%: the one time it was paid, it was paid at about the Treasury's own rate
+at the latest TRM in the data (3,498): $0.89 an ADS gross, $0.59 beyond a quarter; nominal pesos over five years, not compounded

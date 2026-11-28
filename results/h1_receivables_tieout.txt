@@ -1,0 +1,4 @@
+cash-flow swing H1 2025 -> H1 2026: 13,323 bn = the 13.3 tn in the commentary
+note 7: opening 3,029 + revenue 5,999 + other 103 - collections 1,024 - dividend offset 128 = closing 7,979
+balance roll (closing - opening + collections + offset): 6,102 bn vs note 7 revenue 5,999 bn (difference is mobilizations and the opportunity cost line)
+no tax offsets of the fund in the half: none in note 7's movement

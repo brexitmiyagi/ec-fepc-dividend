@@ -1,0 +1,12 @@
+event        ex-date      drop/dividend   EC total return   fitted from ILF+BNO   unexplained
+2022 March   2022-04-19     101%           -0.1%             -2.1%               +2.0%
+2022 June    2022-06-28      36%           +4.3%             +0.5%               +3.8%
+2023         2023-04-25     214%           -8.2%             -1.8%               -6.4%
+2024         2024-04-04      93%           +0.5%             +0.7%               -0.2%
+2025         2025-04-03     222%           -5.6%             -2.4%               -3.2%
+2026         2026-04-29      29%           +3.3%             +2.8%               +0.5%
+
+average drop/dividend 116%; above 200% in 2 events
+average unexplained move -0.6%; standard deviation 3.7%, so the average is well inside noise
+2023: 25 April, the day Petro asked his whole cabinet to resign; 2025: 3 April, the day after the US tariff announcement
+the local share can go ex days before the ADR (Portafolio, 21 Apr 2023: local ex-dividend from Friday 21 April; ADR ex 25 April), so part of the dividend can already be in the ADR price before its own ex-date

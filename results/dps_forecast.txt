@@ -1,0 +1,17 @@
+ordinary payouts used (share of profit to shareholders): 2022 64%, 2023 63%, 2024 54%, 2025 64%, 2026 47%, budget 50%
+netting odds 65%; if netted, share of what's owed: all (2023) or two-thirds (2024), 50/50
+
+point forecast (median): COP 292 a share; mean COP 276
+10th-90th percentile: COP 225 to 304; 25th-75th: COP 247 to 300
+P(dividend > COP 200) = 100%
+P(dividend > COP 231) = 83%
+P(dividend > COP 260) = 67%
+P(dividend > COP 284) = 66%
+P(dividend > COP 308) = 0%
+
+without netting the payout alone puts the dividend at: COP 297, COP 295, COP 253, COP 296, COP 221, COP 231
+
+robustness
+  this government's 2025 and 2026 votes plus the budget: median COP 288, mean 265, 10-90% 220-304, P(>231) 66%
+  all payouts, netting odds 50%: median COP 290, mean 274, 10-90% 224-304, P(>231) 81%
+  all payouts, netting odds 80%: median COP 293, mean 279, 10-90% 226-305, P(>231) 85%

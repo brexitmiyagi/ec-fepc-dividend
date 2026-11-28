@@ -1,0 +1,6 @@
+received  approved  fiscal table  gap   budget execution text  gap    paid in
+2024        9,217     9,217       +0     1,600               -7,617   part TES from BanRep's monetary portfolio, rest cash (Law 2342 of 2023); split not given
+2025       10,031    10,028       -3     9,200                 -831   cash, per the release summary (not read verbatim)
+2026       13,855    13,855       +0       n/a                  n/a    part TES, part cash; split not given
+
+2024's gap is most likely the TES part of the payment (I haven't seen the split). 2025's 0.8 tn is unexplained: the fiscal table has the full 10.03 tn, so the money is in the fiscal accounts; the budget text's 9.2 is on a narrower basis. Not material to Ecopetrol.
