@@ -1,0 +1,7 @@
+event,extraordinary,estimation_days,alpha,beta_ilf,beta_bno,resid_sd_daily,runup_car_pct,runup_t,runup_days,post_car_pct,post_t,post_days,note
+2022 March,yes,71,-0.001,0.446,0.382,0.0143,14.2,1.75,32,-10.2,-1.59,20,"estimation window starts Nov 2021 (price data start), so only 71 days"
+2022 June,yes,135,-0.001,0.509,0.341,0.0159,-24.6,-3.87,16,-7.7,-1.08,20,"overlaps the 19 Jun 2022 presidential runoff"
+2023,yes,250,-0.001,0.601,0.467,0.0242,7.9,0.54,36,-1.6,-0.15,20,
+2024,yes,250,0.000,0.732,0.552,0.0179,12.8,1.57,21,0.1,0.01,20,
+2025,no,250,0.000,0.666,0.387,0.0179,6.2,0.77,20,-13.4,-1.68,20,
+2026,no,250,-0.001,0.678,0.597,0.0172,-10.0,-0.96,37,17.6,2.29,20,

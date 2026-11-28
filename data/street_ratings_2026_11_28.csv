@@ -1,0 +1,13 @@
+item,value,source
+wall_st_analysts_90d,11,"Seeking Alpha EC sell-side ratings page, read 28 Nov 2026"
+strong_buy,0,same
+buy,0,same
+hold,8,same
+sell,1,same
+strong_sell,2,same
+average_rating,2.54 (HOLD),same
+average_price_target_usd,15.60,same
+low_price_target_usd,10.60,same
+high_price_target_usd,19.00,same
+sa_analysts_rating,BUY (4.00),same
+quant_rating,HOLD (3.39),same
