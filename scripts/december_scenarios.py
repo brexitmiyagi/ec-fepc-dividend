@@ -17,15 +17,22 @@ print(f"2027 import parity at the strip: diesel COP {par_d:,.0f}/gal, gasoline C
 def accrual(avg_dsl_ip):
     return 365*1e3*42*(VD*(par_d - avg_dsl_ip) + VG*(par_g - gas_ip))/1e12
 steps = list(range(1, 14))   # Dec-26 to Dec-27
+# Odds revised 28 Nov 2026 for the new government's record: diesel frozen since the 10 Aug earthquake; on
+# 1 Oct the president reversed a COP 46 gasoline rise on X; November frozen; the ministries say they will
+# "evaluate" December. A targeted end of the diesel subsidy for private, official and diplomatic vehicles
+# (government estimate COP 0.698 tn a year to the fund) is under study with no date.
+TARGETED = 0.698
 scen = {
-    'Frozen': (0.55, dsl_ip),
-    'One COP 400 rise in December': (0.35, dsl_ip + 400),
-    'COP 400 a month toward parity': (0.10, min(par_d, dsl_ip + 400*sum(range(2, 14))/12)),
+    'Frozen': (0.60, dsl_ip),
+    'Frozen, private and official vehicles to parity': (0.20, None),
+    'One COP 400 rise in December': (0.15, dsl_ip + 400),
+    'COP 400 a month toward parity': (0.05, min(par_d, dsl_ip + 400*sum(range(2, 14))/12)),
 }
 base = accrual(dsl_ip); budget = 8.389; ebitda_lev_base = 2.01
 ev = 0
 for n, (p, ip) in scen.items():
-    a = accrual(ip); ev += p*a
+    a = accrual(dsl_ip) - TARGETED if ip is None else accrual(ip); ip = dsl_ip if ip is None else ip
+    ev += p*a
     print(f"{n:32s} p={p:.0%}: avg 2027 diesel producer income COP {ip:,.0f} -> 2027 accrual COP {a:.1f} tn ({a/2123*100:.2f}% of GDP); "
           f"Ecopetrol gross debt/EBITDA end-2027 about {ebitda_lev_base + (a-base)/e27:.2f}x")
 print(f"probability-weighted 2027 accrual COP {ev:.1f} tn. Plan assumes the fund runs a 0.3% of GDP surplus in 2027.")
