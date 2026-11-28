@@ -1,0 +1,18 @@
+reserves 31 Dec 2025: COP 30.3 tn vs subscribed capital 25.0 tn -> reserves exceed capital: True
+  so art. 454 lifts the legal minimum payout from 50% to 70% unless 78% of shares present vote otherwise
+March 2026: separate net income 9.03 tn + released reserves 17.14 tn -> pot 25.66 tn
+  company proposal: dividend 4.523 tn (COP 110), reserve 21.14 tn
+  Ministry's version: dividend 4.975 tn (COP 121/share, 55.1% payout), reserve 20.69 tn
+  the extra dividend came straight out of the reserve: 452 bn less reserve = 452 bn more dividend
+  votes, % of shares present: company 110 8.72%, Ministry 121 90.92%, shareholder 130 0.30%
+  occasional reserve now: COP 503 a share
+
+year paid  DPS  extra  receivable at prior YE (tn)  Nation share netted (tn)
+2022       448   168     7.8                        n/a
+2023       593   106    26.3                        21.58
+2024       312    34    20.5                        7.35
+2025       214     0     7.6                        0.00
+2026       121     0     3.0                        0.13
+
+YE26 receivable 13.1 tn -> Ecopetrol S.A. share 10.3 tn -> dividend that nets it all against the Nation: COP 284/share (+23% vs the budget's 231); minorities' cash cost 1.35 tn
+YE26 receivable 14.2 tn -> Ecopetrol S.A. share 11.2 tn -> dividend that nets it all against the Nation: COP 308/share (+33% vs the budget's 231); minorities' cash cost 1.46 tn

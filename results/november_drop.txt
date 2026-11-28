@@ -1,0 +1,21 @@
+window 13 Nov close to 19 Nov close, 4 trading days
+EC -14.3%  SPY -5.2%  ILF -8.6%  BNO -3.7%  (log returns)
+
+model: ILF + oil, n=132, betas ilf 0.63, bno 0.40, daily resid sd 2.20%
+  ilf part -5.4 pts
+  bno part -1.5 pts
+  left over -7.7 pts, z = -1.75
+
+model: SPY + ILF + oil, n=132, betas spy 0.08, ilf 0.61, bno 0.41, daily resid sd 2.21%
+  spy part -0.4 pts
+  ilf part -5.2 pts
+  bno part -1.5 pts
+  left over -7.4 pts, z = -1.68
+    2026-11-16 left over +0.3 pts
+    2026-11-17 left over -0.6 pts
+    2026-11-18 left over -2.7 pts
+    2026-11-19 left over -4.4 pts
+
+same model fitted on SPY down days only (n=67): betas SPY 0.42, ILF 0.98, oil 0.41; left over -4.5 pts
+
+week to 20 Nov: ADR -13.4%, local share -9.6% in pesos, implied peso -4.3% vs the dollar (COP 3,318 to 3,466)

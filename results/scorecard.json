@@ -48,14 +48,16 @@
  },
  {
   "id": "c5",
-  "call": "The March 2027 dividend is between COP 200 and 280 a share (Treasury budget: 231)",
-  "probability": 0.65,
+  "call": "The March 2027 dividend is above the Treasury's budgeted COP 231 a share",
+  "probability": 0.6,
   "made": "2026-11-28",
   "resolves": "2027-03-31",
   "checked_against": "Ecopetrol shareholders\u2019 meeting",
   "status": "open",
   "outcome": "",
-  "brier": null
+  "brier": null,
+  "linked_with": "c5/c11 scored as one: both depend on how the Nation settles the fund in March",
+  "note": "Revised before publication from \"between COP 200 and 280 (65%)\" after the 2022-2024 netting precedent"
  },
  {
   "id": "c6",
@@ -111,5 +113,17 @@
   "status": "open",
   "outcome": "",
   "brier": null
+ },
+ {
+  "id": "c11",
+  "call": "Part of the Nation's March 2027 dividend is netted against the FEPC receivable rather than paid in cash",
+  "probability": 0.65,
+  "made": "2026-11-28",
+  "resolves": "2027-06-30",
+  "checked_against": "Ecopetrol Q1/H1 2027 filings (dividends offset against FEPC)",
+  "status": "open",
+  "outcome": "",
+  "brier": null,
+  "linked_with": "c5/c11 scored as one"
  }
 ]
