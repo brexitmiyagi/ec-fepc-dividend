@@ -8,7 +8,7 @@ March 2026: separate net income 9.03 tn + released reserves 17.14 tn -> pot 25.6
   occasional reserve now: COP 503 a share
 
 year paid  DPS  extra  receivable at prior YE (tn)  Nation share netted (tn)
-2022       448   168     7.8                        n/a
+2022       448   205     7.8                        n/a
 2023       593   106    26.3                        21.58
 2024       312    34    20.5                        7.35
 2025       214     0     7.6                        0.00

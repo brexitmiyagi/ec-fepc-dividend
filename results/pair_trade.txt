@@ -1,0 +1,8 @@
+104 weeks, 2024-11-29 to 2026-11-27; EC annualised volatility 37%
+short $1 EC, long $0.48 Petrobras (two years): correlation 0.53, volatility of what's left 31% a year
+short $1 EC, long $0.45 Petrobras (six months): correlation 0.63, volatility of what's left 32% a year
+  dividend carry on the two-year hedge: pay 9.4% on EC, receive 4.7% on Petrobras: net -4.7% a year
+short $1 EC, long $0.47 Brent fund (two years): correlation 0.54, volatility of what's left 31% a year
+short $1 EC, long $0.40 Brent fund (six months): correlation 0.49, volatility of what's left 36% a year
+  dividend carry on the two-year hedge: pay 9.4% on EC, receive 0.0% on Brent fund: net -9.4% a year
+dollar for dollar against Petrobras: volatility 37% a year, dividend carry +0.3%

@@ -1,0 +1,15 @@
+2027 EBITDA (COP tn): upstream 27.4, refining 9.5, pipelines 10.4
+forward EV/EBITDA: Petrobras 2.43, YPF 2.35 (average 2.39); European median 3.70 (Shell 3.7, Total 3.73, BP 2.7, Eni 4.71, Equinor 1.62)
+oil multiple the price implies (value = $13.48): 2.94x, against 2.39x for Petrobras/YPF and 3.70x for the European median
+oil multiple that gets to my SELL line (6.9% with the March dividend): 2.87x
+
+oil multiple   value $/ADS   return incl. March   rating at 10% / 11.9% / 14%
+2.4x              10.70       -11.2%            SELL / SELL / SELL
+3.0x              13.78       +11.7%            HOLD / HOLD / HOLD
+3.5x              16.35       +30.8%            BUY / BUY / BUY
+3.70x Europe      17.38       +38.4%            BUY / BUY / BUY
+4.0x              18.92       +49.8%            BUY / BUY / BUY
+
+from the 2025 20-F: revenue $66.2/boe at $68.64 Brent, production + development cost $35.6/boe, proved reserves 1,944 mmboe (end-2026 about 1,868)
+reserves value at the strip, as disclosed: $22.7 bn = COP 79.5 tn (upstream at 2.39x is 65.5); parts $12.60 an ADS, +2.9% with the March dividend
+reserves value at the strip, less 30% for overhead, transport tariffs already in the pipeline value, and abandonment: $15.9 bn = COP 55.6 tn (upstream at 2.39x is 65.5); parts $9.28 an ADS, -21.7% with the March dividend
