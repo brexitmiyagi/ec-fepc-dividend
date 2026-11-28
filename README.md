@@ -1,8 +1,8 @@
 # ec-fepc-dividend
 
-Data and code behind my Seeking Alpha piece on Ecopetrol (EC), "The Nation Sets The Dividend, And The Price Still Needs $104 Oil", and a companion note on Colombia's fuel subsidy. SELL, value about $9 an ADS, written 28 November 2026.
+Data and code behind my Seeking Alpha piece on Ecopetrol (EC), "The March Dividend Is A Debt Settlement, And The Price Still Needs $97 Oil", and a companion note on Colombia's fuel subsidy. SELL, value about $10.65 an ADS, written 28 November 2026.
 
-The short version. The March dividend is the Nation's vote: it cast 90.9% of the shares present in March 2026, and the occasional reserve is released and re-voted every year. The Treasury budgets COP 231 a share. In 2022, 2023 and 2024, when the fuel fund (FEPC) owed Ecopetrol a lot, the meeting added an extraordinary dividend and netted the Nation's share against the fund. Netting the 2026 balance in full means about COP 284 to 308 a share. That cheque comes out of a receivable already on the balance sheet. On a sum of the parts at peer EV/EBITDA the price needs Brent at about $104 in 2027 and $94 in 2028; the CME strip is $84 and $74.
+The short version. The March dividend is the Nation's vote: it cast 90.9% of the shares present in March 2026, and the occasional reserve is released and re-voted every year. The Treasury budgets COP 231 a share. In 2022, 2023 and 2024, when the fuel fund (FEPC) owed Ecopetrol a lot, the meeting added an extraordinary dividend and netted the Nation's share against the fund. Netting the 2026 balance in full means about COP 284 to 308 a share. That cheque comes out of a receivable already on the balance sheet: neutral at book, worth about 15 to 16 cents an ADS to a minority holder at market. On a sum of the parts at peer EV/EBITDA, with the receivable added back, the price needs Brent at about $97 in 2027 and $87 in 2028; the CME strip is $84 and $74.
 
 ## How to run it
 
@@ -121,6 +121,8 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 
 ## Corrections
 
+- The parts valuation subtracted end-2026 net debt but never added back what the fuel fund owes Ecopetrol. It now adds the year-end receivable (COP 13.1 to 14.2 tn on my index) at face less a year at the 12.25% policy rate, $1.69 an ADS. Value $8.96 -> $10.65 (range $10.58-10.72), return with the March dividend -24.1% -> -11.5%, Brent the price needs $104/$94 -> $97/$87, HOLD line $101/$91 -> $94/$84. Still SELL at a 10%, 11.9% and 14% cost of equity. The Excel shows $10.62 because its parts central is the rounded 8.93.
+- The note said a netted dividend leaves minorities no better off. That's true at book. At market, where the receivable is worth less than face, full netting is worth about COP 28-30 a share, 15-16 cents an ADS, to a minority holder (reserve_and_netting.py).
 - The occasional reserve was COP 21.1 trillion in the company's proposal. The meeting voted COP 20.7 trillion (the ministry took 0.45 tn of it into the dividend), about COP 503 a share, not 514.
 - The 2025 dividend: the budget annex's COP 9.6 tn "girados por Ecopetrol" does tie to the budget's own total of dividends and profits (COP 18.8 tn executed in 2025) once the annex's COP 9.2 tn from the central bank is taken out. So 9.6 looks like everything except the central bank, not Ecopetrol alone. Ecopetrol says it paid the Nation 7,786 bn, and so does the fiscal council. My earlier note said the annex didn't tie to its table; it does, the label is what's off.
 - Management's 2027 fund guidance (COP 1-3 tn at about $72 Brent) is now sourced to the Q2 call transcript (CFO Camilo Barco), not a press write-up.
