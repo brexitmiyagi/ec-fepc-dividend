@@ -1,8 +1,8 @@
 # ec-fepc-dividend
 
-Data and code behind my Seeking Alpha piece on Ecopetrol (EC), "The 2027 Dividend Is A Peak, And The Price Already Pays For It". SELL, 12-month target $8.86, written 28 November 2026.
+Data and code behind my Seeking Alpha piece on Ecopetrol (EC), "The Nation Sets The Dividend, And The Price Still Needs $104 Oil", and a companion note on Colombia's fuel subsidy. SELL, value about $9 an ADS, written 28 November 2026.
 
-The short version. The Finance Ministry's 2027 budget carries COP 8.4 trillion of Ecopetrol dividends to the Nation, COP 231 a share or 49% of my 2026 profit, not the 60% bulls talk about. Ecopetrol can pay it (gross debt 2.02x EBITDA at end-2027); the 2.5x ceiling only breaks in 2028 if the Treasury stops paying the fuel fund. Free cash flow to equity is about the dividend, organic reserve replacement was 72% over 2023-25 once royalty reclassifications are taken out, and the dividend falls to about $0.84 at the strip. Target $8.86 is half a dividend model ($6.83, three Brent cases at CME options odds, peso on its 2021-26 link) and half a sum of the parts ($12.19), less 35% of DIAN's claim. About -25% with the March dividend. SELL.
+The short version. The March dividend is the Nation's vote: it cast 90.9% of the shares present in March 2026, and the occasional reserve is released and re-voted every year. The Treasury budgets COP 231 a share. In 2022, 2023 and 2024, when the fuel fund (FEPC) owed Ecopetrol a lot, the meeting added an extraordinary dividend and netted the Nation's share against the fund. Netting the 2026 balance in full means about COP 284 to 308 a share. That cheque comes out of a receivable already on the balance sheet. On a sum of the parts at peer EV/EBITDA the price needs Brent at about $104 in 2027 and $94 in 2028; the CME strip is $84 and $74.
 
 ## How to run it
 
@@ -14,6 +14,10 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 
 ## What each script backs
 
+- `reserve_and_netting.py`: who decides the dividend (the March 2026 vote, the reserve released and re-voted, art. 155 and 454 of the Commercial Code), the 2022-2026 dividend against the fund balance, and the dividend that would net the 2026 balance in full.
+- `november_drop.py`: EC's fall from 13 to 19 November split into US market, Latin America, oil and what's left, with down-day betas and the ADR against the local share.
+- `diesel_users.py`: why El Nino diesel for grid power plants doesn't enter the fund, and what share of fund diesel the government's targeted reform assumes private and official vehicles burn.
+- `data/fepc_settlement_ledger.csv`: every FEPC liquidation and payment to Ecopetrol I could document since 2022, with resolution numbers, instrument (cash, TES, dividend offset) and source.
 - `model2.py`: the full driver model. Peso forward and the peso-oil elasticity, the surtax schedule, E&P per barrel, refining off the CME heating oil and RBOB strips, pipelines, ISA, Q4 2026 from October and November prices, the FEPC tracker, 2027-2032, the cash bridge and leverage grid, free cash flow to equity, the three cases, the sum of the parts net of the ISA debt, the target and the rating.
 - `december_scenarios.py`: the December diesel decision three ways and the 2027 fund accrual under each.
 - `valuation_primary.py`: the note's valuation. The EV/EBITDA sum of the parts as the primary method, the Brent the price needs on that method, the cost of equity at 10%, 11.9% and 14%, the dividend model on integrated profit, and the dividend path by year.
@@ -50,6 +54,14 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 
 ## Sources
 
+- Ecopetrol shareholders' meeting minutes, 27 March 2026 (Acta 050; profit distribution, the ministry's counter-proposal, votes): https://files.ecopetrol.com.co/web/esp/documentos/260327acta-aga050ecp.pdf
+- Ecopetrol, decisions of the extraordinary meeting of 15 September 2026: https://files.ecopetrol.com.co/web/esp/informacion%20relevante/agae-15sep-esp.pdf
+- Ecopetrol Q2 and Q3 2026 earnings call transcripts (Seeking Alpha): https://seekingalpha.com/article/4930152 and https://seekingalpha.com/article/4967936
+- MHCP/MME technical concept on large consumers (Nov 2023), quoting Decree 1073 of 2015: https://www.minenergia.gov.co/documents/11211/3._Concepto_tecnico.pdf
+- PGN income execution, December 2025 (Portal de Transparencia Economica): https://www.pte.gov.co/es/ingresos-2025-seguimiento-ejecuci%C3%B3n
+- Banco de la Republica 2024 profit and transfer: https://banrep.gov.co/es/noticias/banrep-obtuvo-utilidad-2024
+- Peso in November (Bloomberg data via Bloomberg Linea): https://www.bloomberglinea.com/mercados/peso-colombiano-es-la-peor-moneda-del-mundo-en-noviembre-pero-goldman-cree-en-una-recuperacion/
+- ACP year-end estimate, 9 Nov 2026 (El Tiempo): https://www.eltiempo.com/economia/sectores/mantener-congelado-el-diesel-sumaria-14-billones-a-la-crisis-fiscal-de-colombia-el-precio-deberia-subir-8-3599236
 - Ecopetrol 3Q26 results: https://www.sec.gov/Archives/edgar/data/1444406/000129281426005289/ex99-1.htm
 - Ecopetrol H1 2026 6-K: https://www.sec.gov/Archives/edgar/data/1444406/000110465926124206/ec-20260630x6k.htm
 - Ecopetrol 2025 20-F (Article 71 of Law 2559 of 2025, offsets, reserve, dividend rules): https://www.sec.gov/Archives/edgar/data/1444406/000110465926053172/ec-20251231x20f.htm
@@ -70,6 +82,9 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 
 ## Things to be careful with
 
+- The 79% Ecopetrol share of the fund balance is from June 2026 (Q2 call). The full-netting dividend (COP 284-308) uses it for the year-end balance.
+- The November decomposition is a regression on six months of daily data. The residual (4.5 to 7.4 points) is consistent with Colombia-specific risk that week, but I can't prove the cause.
+- The thermal-diesel point rests on the rules (Decree 1073 of 2015, Decree 0763 of 2024), not on SICOM data by user, which isn't public.
 - Local vs IFRS. Ecopetrol's press releases and the dividend use Colombian IFRS; the 20-F uses IASB IFRS. 2025 profit was COP 9,029 bn local and 10,488 bn IFRS. The 2023-25 segment history in model.py is IFRS (only basis with segment detail); 2026 onward is local.
 - The pipeline value (15 years of flat dollar profit) is a judgement.
 - ISA's price is the 27 Nov close on TradingView, cross-checked against La República's intraday range. TES yields are from 16 October.
@@ -90,6 +105,8 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 
 ## Things I couldn't do
 
+- The credit cross-check (Ecopetrol dollar bonds against the Republic around fund events, from FINRA TRACE): FINRA's bond pages need its terms of use accepted, which I haven't done for this run.
+- Diesel volumes by type of user: SICOM doesn't publish them. diesel_users.py backs out what the government's own estimate implies instead.
 - Consensus line by line: I don't have Bloomberg or Visible Alpha. data/consensus_seeking_alpha_2026_11_27.csv has what Seeking Alpha publishes (revenue, EBITDA, EPS, DPS).
 - Monthly SICOM volumes and the fund's liquidations by beneficiary: not public in a form I could read. A derecho de petición to the Energy and Finance ministries asks for both.
 - The 15-year TES zero rate is extrapolated from BanRep's 10-year point; the three decay values in tes_trade.py show it moves the spread by about 3bp.
@@ -104,6 +121,11 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 
 ## Corrections
 
+- The occasional reserve was COP 21.1 trillion in the company's proposal. The meeting voted COP 20.7 trillion (the ministry took 0.45 tn of it into the dividend), about COP 503 a share, not 514.
+- The 2025 dividend: the budget annex's COP 9.6 tn "girados por Ecopetrol" does tie to the budget's own total of dividends and profits (COP 18.8 tn executed in 2025) once the annex's COP 9.2 tn from the central bank is taken out. So 9.6 looks like everything except the central bank, not Ecopetrol alone. Ecopetrol says it paid the Nation 7,786 bn, and so does the fiscal council. My earlier note said the annex didn't tie to its table; it does, the label is what's off.
+- Management's 2027 fund guidance (COP 1-3 tn at about $72 Brent) is now sourced to the Q2 call transcript (CFO Camilo Barco), not a press write-up.
+- The March dividend call is changed before publication: from "between COP 200 and 280 (65%)" to "above COP 231 (60%)", with a linked call that part of the Nation's share is netted (65%). The 2022-2024 netting precedent made the old range too low at the top.
+- El Nino diesel for thermal plants was listed as a soft spot. It isn't in the fund by rule (large consumers pay at least import parity since Aug 2024), so it's out of the soft spots.
 - The headline Brent ($109/$99) was solved on the old blend of cash and parts. On the primary method it's $104/$94, HOLD at $101/$91.
 - The dividend model used the segment build's profit; it now uses the integrated three statements in every year and case (valuation_primary.py). Cash value $5.75 at 11.9%, from $6.18.
 - December odds were anchored on the previous government's 2024 climbdown. Revised for the new government's record: full freeze 60%, freeze with private and official vehicles moved 20%, one COP 400 rise 15%, march to parity 5%.
