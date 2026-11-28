@@ -98,6 +98,8 @@ inp("cash", "Cash and equivalents", 16.3, "0.0")
 inp("nd26", "Net debt end-2026E", 101.32, "0.00")
 inp("fepc26", "FEPC receivable end-2026E", 13.1, "0.00", "11.4 at Sep + Q4 index 3.24 - 1.555 TES on 15 Dec", key=True)
 inp("collect", "Treasury pays last year's FEPC during the year (1 yes, 0 no)", 1, "0", "Set 0 to test the 2.5x ceiling", key=True)
+inp("fepcmid", "FEPC receivable end-2026E, midpoint of spot and lagged index", 13.65, "0.00", "13.1 spot, 14.2 lagged (fepc_index.py)", key=True)
+inp("policy", "Policy rate, to discount the receivable one year", 0.1225, "0.00%", "BanRep policy rate; the receivable is collected during 2027")
 inp("offset", "Nation nets its dividend against the FEPC (1 yes, 0 no)", 0, "0")
 section("FEPC tracker calibration")
 inp("kd", "ACPM producer income (COP/bbl)", 6296.22*42, "#,##0", "CREG Circular 358/360 de 2026: COP 6,296.22/gal from 1 Oct 2026")
@@ -271,15 +273,16 @@ for a in ("C28", "C29", "C30"): wv[a].number_format = "0.0%"
 wv["C27"].fill = YEL; wv["C31"].font = BOLD
 wv["A33"] = "Probabilities from CME options on 25 Nov 2026 (options_implied_odds.py), risk-neutral. Price-implied return needs a solver; model2.py prints it (5.39% on 28 Nov)."
 
-wv["A35"] = "Primary method: EV/EBITDA sum of the parts (sotp_ev.py)"; wv["A35"].font = BOLD
+wv["A35"] = "Primary method: EV/EBITDA sum of the parts, before the fund receivable (sotp_ev.py)"; wv["A35"].font = BOLD
 for i, (l, v) in enumerate((("Low (other minorities 12.8 tn)", 8.38), ("Central", 8.93), ("High (other minorities 4.8 tn)", 9.49))):
     rr = 36+i; wv.cell(row=rr, column=1, value=l); wv[f"C{rr}"] = v; wv[f"C{rr}"].font = BLUE; wv[f"C{rr}"].number_format = "$0.00"
     wv[f"C{rr}"].comment = Comment("sotp_ev.py: peer EV/EBITDA (PBR, YPF for oil; TGS for pipelines), ISA at market with ISA's own 30 Sep 2026 net debt and minorities, after DIAN", "model")
-wv["A39"] = "Target, primary method"; wv["C39"] = "=C37"; wv["C39"].number_format = "$0.00"; wv["C39"].fill = YEL
+wv["A39"] = "Target, primary method (central + FEPC receivable at face less a year at the policy rate)"; wv["C39"] = f"=C37+{N['fepcmid']}/(1+{N['policy']})*10^12/{N['shares']}*{N['ads']}/{N['s0']}"; wv["C39"].number_format = "$0.00"; wv["C39"].fill = YEL
+wv["C39"].comment = Comment("Correction 28 Nov 2026: net debt is subtracted, so the receivable the fund owes Ecopetrol must be added (valuation_primary.py)", "model")
 wv["A40"] = "Expected total return incl. March dividend"; wv["C40"] = f"=(C39+B6)/{N['px']}-1"; wv["C40"].number_format = "0.0%"
 wv["A41"] = "Rating, primary method"; wv["C41"] = '=IF(C40<C30-0.05,"SELL",IF(C40>C30+0.05,"BUY","HOLD"))'; wv["C41"].font = BOLD
 wv["A43"] = "Cross-checks"; wv["A43"].font = BOLD
-wv["A44"] = "Dividend model, probability-weighted, after DIAN"; wv["C44"] = "=C14-C26"
+wv["A44"] = "Dividend model on segment profit, probability-weighted, after DIAN (on integrated profit it is $5.75: valuation_primary.py)"; wv["C44"] = "=C14-C26"
 wv["A45"] = "Sum of the parts at peer P/E, after DIAN"; wv["C45"] = "=C23-C26"
 wv["A46"] = "Equal-weight blend (the old headline)"; wv["C46"] = "=C27"
 for a in ("C44", "C45", "C46"): wv[a].number_format = "$0.00"

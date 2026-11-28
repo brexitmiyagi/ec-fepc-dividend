@@ -66,6 +66,23 @@ for ye in YE26:
     dps = ecp * 1e12 / NATION
     L.append(f"YE26 receivable {ye:.1f} tn -> Ecopetrol S.A. share {ecp:.1f} tn -> dividend that nets it all against the Nation: COP {dps:.0f}/share ({dps/BUDGET_DPS*100-100:+.0f}% vs the budget's {BUDGET_DPS}); minorities' cash cost {dps*(SHARES-NATION)/1e12:.2f} tn")
 
+# Book versus market for a minority holder. Netting cancels the Treasury's IOU at face, but the
+# market (and my valuation) takes the receivable at face less a year at the 12.25% policy rate.
+# Compare the budget (COP 231 in cash to everyone, the receivable collected later) with full netting.
+PV = 1/1.1225
+FWD_COP_PER_USD = 231*20/1.27      # the peso the note uses for March 2027 (COP 231 = $1.27 an ADS)
+MIN = SHARES - NATION
+L.append('')
+for ye in YE26:
+    rec = ye*1e12
+    dps = ye*ECP_SHARE_OF_RECEIVABLE*1e12/NATION
+    # budget: cash out 231 a share; receivable worth PV x face
+    eq_a = -BUDGET_DPS*SHARES + PV*rec
+    # netting: Nation's dividend offsets the receivable at face, minorities paid cash
+    eq_b = -dps*MIN + PV*(rec - dps*NATION)
+    gain = (dps - BUDGET_DPS) + (eq_b - eq_a)/SHARES
+    L.append(f"book vs market, YE26 {ye:.1f} tn: full netting at COP {dps:.0f} vs budget {BUDGET_DPS}: minority gain COP {gain:.1f}/share = ${gain*20/FWD_COP_PER_USD:.2f} an ADS (at book it is zero)")
+
 txt = '\n'.join(L)
 print(txt)
 open(os.path.join(OUT, 'reserve_and_netting.txt'), 'w').write(txt + '\n')
