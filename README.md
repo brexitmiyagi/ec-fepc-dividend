@@ -14,6 +14,11 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 
 ## What each script backs
 
+- `dps_forecast.py`: my point forecast for the March 2027 dividend, with its distribution: profit range, the ordinary payouts since 2022 and the budget's, and netting at my odds and the 2023/2024 precedents. Prints the robustness runs.
+- `cost_of_delay.py`: what the late payment has cost Ecopetrol since 2021, the balance charged at the 1-year TES zero rate, less the one compensation paid (COP 128 bn in 2026), gross and beyond one quarter's normal lag.
+- `ex_day_check.py`: whether EC falls by more than the dividend on the ex-date. On raw closes it does, on average; after the dividend and the day's market move it doesn't.
+- `h1_receivables_tieout.py`: ties the H1 commentary's COP 13.3 tn to the cash-flow swing and the fund accrual to note 7. Fails loudly if either breaks.
+- `banrep_transfers.py`: the central bank's profit to the Treasury three ways (approved, fiscal table, budget execution), for the macro note.
 - `multiple_history.py`: Ecopetrol's trailing EV/EBITDA against Petrobras at each year-end 2016-2024 from the 20-F XBRL (data/ec_pbr_multiple_history_inputs.csv), the peer groups, and the fair oil multiple that history implies.
 - `scenarios.py`: the probability-weighted value (oil at CME options odds x multiple at 2.4x or 3.0x), the bull case sized piece by piece (record refining margin, ISA sale at a control premium, 3.0x, oil +$15), and value at different pesos with net debt in pesos or dollars.
 - `dividend_event_adjusted.py`: the dividend event study on abnormal returns (EC against its fitted link to ILF and Brent); parameters in data/dividend_event_abnormal_returns.csv.
@@ -102,7 +107,7 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 - The pipeline value (15 years of flat dollar profit) is a judgement.
 - ISA's price is the 27 Nov close on TradingView, cross-checked against La República's intraday range. TES yields are from 16 October.
 
-- The FEPC accrual is a balance roll (closing minus opening plus payments). The H1 6-K also mentions a COP 13.3 trillion increase in receivables "due to FEPC accruals", which is bigger than my roll. If some FEPC was settled against taxes, the true accrual is bigger than mine and my number is the floor.
+- The FEPC accrual is a balance roll (closing minus opening plus payments). The H1 2026 interim statements' note 7 gives the accrual directly: COP 5,999 bn of revenue in the half, which matches the roll. The COP 13.3 trillion "increase in receivables" in the H1 commentary is the year-on-year swing in the cash-flow line (an increase of 8,636 bn in H1 2026 against a decrease of 4,687 bn in H1 2025), not a bigger accrual, and none of the fund was settled against taxes in the half.
 - The E&P fit is five reported periods. Residuals are about ±12,000 pesos a barrel. Treat 2028 profit as a range.
 - The 2034 Republic yield is a straight line between October's 2032 and 2037 Yankees. The Damodaran premium is from January 2026.
 - The dividend held flat forever is generous for a company with 7.8 years of proved reserves.
@@ -133,6 +138,10 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 - Brava's minority holders: the E&P fit is on reported segment EBITDA and I haven't separated what belongs to Brava's other holders.
 
 ## Corrections
+
+- The README said the H1 6-K's COP 13.3 trillion increase in receivables might mean fund settlements against taxes, making my accrual a floor. It doesn't: 13.3 is the swing in the cash-flow line between H1 2025 and H1 2026, and note 7 gives an H1 accrual of 5,999 bn, which my roll matches.
+- The ex-date drops bigger than the dividend: averaged over six ex-dates the raw drop is 116% of the dividend, but after taking out the day's ILF and Brent moves the unexplained part averages -0.6% with a 3.7% standard deviation (ex_day_check.py). The two big ones fell on 25 April 2023, when Petro asked his cabinet to resign, and on 3 April 2025, the day after the US tariff announcement.
+- The central bank gap: the 2027 budget annex's fiscal table books the full COP 10.03 tn BanRep transfer in 2025; the 9.2 is from the annex's budget-execution text, a narrower basis (it shows 1.6 tn for 2024 against 9.2 transferred, most of which came in TES). 0.8 tn of 2025 is still unplaced (banrep_transfers.py).
 
 - Headline value moved from a single $10.65 to a probability-weighted $11.55 (scenarios.py). Still SELL at every cost of equity tested.
 - The event study's post-ex-date pattern weakens once EC's link to ILF and Brent is taken out (dividend_event_adjusted.py), so the timing call is now on the run-up into the ex-date, not the drop after it.
