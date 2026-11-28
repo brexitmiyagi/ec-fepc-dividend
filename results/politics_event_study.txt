@@ -1,0 +1,13 @@
+EC daily beta to BNO, May-Oct 2026: 0.30
+event: EC, ILF, BNO, EC less ILF, EC less beta x Brent (one trading day)
+  First round (31 May)               2026-05-29->2026-06-01  EC +11.2%  ILF -0.6%  BNO +3.8%  vs ILF +11.9%  vs oil +10.1%
+  Runoff (21 Jun)                    2026-06-18->2026-06-22  EC -2.0%  ILF +0.3%  BNO -1.7%  vs ILF -2.3%  vs oil -1.5%
+  Inauguration (7 Aug)               2026-08-06->2026-08-07  EC -3.6%  ILF -0.8%  BNO -0.9%  vs ILF -2.7%  vs oil -3.3%
+  Board elected (15 Sep)             2026-09-14->2026-09-15  EC +2.9%  ILF -0.1%  BNO +2.3%  vs ILF +3.0%  vs oil +2.3%
+  Exploration and fracking (26 Sep)  2026-09-25->2026-09-28  EC +0.7%  ILF -1.6%  BNO +1.1%  vs ILF +2.4%  vs oil +0.4%
+  Asset-sale report (25 Nov)         2026-11-24->2026-11-25  EC +3.1%  ILF +2.7%  BNO +2.9%  vs ILF +0.4%  vs oil +2.2%
+pre-election to the September high  : EC +25.0%, Brent ETF +25.6%, ILF +1.6%
+September high to now               : EC -26.2%, Brent ETF -7.3%, ILF -10.9%
+since 30 October                    : EC -21.6%, Brent ETF -17.5%, ILF -1.5%
+pre-election to now                 : EC -7.7%, Brent ETF +16.5%, ILF -9.4%
+EC high 18.26 on 2026-09-15; now 13.48 (-26.2%); pre-first-round close 14.61

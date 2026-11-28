@@ -8,12 +8,13 @@
   "checked_against": "Ministry resolution / Ecopetrol 6-K",
   "status": "open",
   "outcome": "",
-  "brier": null
+  "brier": null,
+  "linked_with": "c1/c4: a bigger or cash payment moves both"
  },
  {
   "id": "c2",
-  "call": "The December fuel decision leaves diesel producer income at COP 6,296 a gallon (no rise)",
-  "probability": 0.55,
+  "call": "December brings no general diesel rise (frozen, or only private and official vehicles moved)",
+  "probability": 0.8,
   "made": "2026-11-28",
   "resolves": "2026-12-31",
   "checked_against": "CREG December circular",
@@ -30,7 +31,8 @@
   "checked_against": "Ecopetrol Q4 2026 results",
   "status": "open",
   "outcome": "",
-  "brier": null
+  "brier": null,
+  "linked_with": "c3/c4 scored as one: both depend on the Q4 accrual"
  },
  {
   "id": "c4",
@@ -41,7 +43,8 @@
   "checked_against": "Ecopetrol Q4 2026 results",
   "status": "open",
   "outcome": "",
-  "brier": null
+  "brier": null,
+  "linked_with": "c3/c4 scored as one: both depend on the Q4 accrual"
  },
  {
   "id": "c5",

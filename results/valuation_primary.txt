@@ -1,0 +1,23 @@
+primary (EV/EBITDA parts, strip): $8.96 a year out; with the March dividend $1.27: -24.1%
+Brent the price needs on the primary method (whole strip shifted):
+  cost of equity 10.0%, earn the cost of equity (10.0%): 2027 $103, 2028 $93
+  cost of equity 10.0%, reach the SELL line (5.0%): 2027 $100, 2028 $90
+  cost of equity 11.9%, earn the cost of equity (11.9%): 2027 $104, 2028 $94
+  cost of equity 11.9%, reach the SELL line (6.9%): 2027 $101, 2028 $91
+  cost of equity 14.0%, earn the cost of equity (14.0%): 2027 $105, 2028 $95
+  cost of equity 14.0%, reach the SELL line (9.0%): 2027 $102, 2028 $92
+cross-check, dividend model on integrated profit, options odds 40/27/34:
+  at 10.0%: $6.69
+  at 11.9%: $5.75
+  at 14.0%: $4.96
+rating at each cost of equity (primary method, SELL below cost of equity less 5 points):
+  10.0%: return -24.1% vs SELL line 5.0% -> SELL
+  11.9%: return -24.1% vs SELL line 6.9% -> SELL
+  14.0%: return -24.1% vs SELL line 9.0% -> SELL
+dividend path at the strip, integrated profit (year paid; COP a share; $ an ADS at the peso forward):
+  2027: $1.27/ADS = COP 231/share  (Treasury budget)
+  2028: $1.05/ADS = COP 205/share  (55% of 2027 profit 15.3 tn)
+  2029: $0.83/ADS = COP 174/share  (55% of 2028 profit 13.0 tn)
+  2030: $0.78/ADS = COP 176/share  (55% of 2029 profit 13.2 tn)
+  2031: $0.80/ADS = COP 196/share  (55% of 2030 profit 14.6 tn)
+yield on $13.48: March 2027 9.5%, 2028 7.8%, 2029 6.1%
