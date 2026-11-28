@@ -1,0 +1,29 @@
+2027 assumptions: Brent $83.6 (CME strip), peso 3,657, production 725 kboed
+
+part                         EBITDA (COP tn)   multiple      value (COP tn)   $ per ADS
+Upstream EBITDA 2027             27.4          x 2.4           65.7            9.14
+Refining EBITDA 2027              9.5          x 2.4           22.9            3.19
+Pipelines EBITDA 2027            10.4          x 4.32          45.0            6.26
+ISA, 51.4% at market                           market          14.7            2.04
+Net debt excluding ISA's                       30 Sep 2026    -70.1           -9.74
+Other minorities                               book            -8.8           -1.23
+Fund receivable, PV                            12.25%          12.2            1.69
+DIAN claim, 35% probability                                                   -0.65
+Equity value                                                   81.6           10.70
+shares 41.12 bn, 20 per ADS, converted at today's peso 3,498; March 2027 dividend $1.27 an ADS
+
+estimates vs consensus (Seeking Alpha mean, 27 Nov 2026)
+  EBITDA 2027: mine COP 56.8 tn = $15.5 bn at my 2027 peso; consensus $14.0 bn
+  EPS 2026: mine $2.60 per ADS (COP 18.47 tn at TRM 3,455) vs consensus $2.57 (3 analysts)
+  EPS 2027: mine $1.95 per ADS (COP 14.0 tn at TRM 3,498) vs consensus $1.82 (6 analysts)
+  EPS 2028: mine $1.40 per ADS (COP 10.1 tn at TRM 3,498) vs consensus $1.50 (6 analysts)
+
+rating bands at an 11.9% cost of equity: SELL below 6.9% expected 12-month return, HOLD 6.9% to 16.9%, BUY above 16.9%
+12-month price target = probability-weighted value $11.55; expected return with the March dividend -4.9% -> SELL
+price at which it becomes a HOLD: $11.99; a BUY: $10.97
+
+oil-weighted value: at 2.4x $10.49, at 3.0x $13.51
+  odds of the 3.0x premium the price needs to deliver a zero return (0.0%): 57%
+  odds of the 3.0x premium the price needs to deliver the SELL line (6.9%): 88%
+  odds of the 3.0x premium the price needs to deliver the cost of equity (11.9%): 110%
+my odds: 35%

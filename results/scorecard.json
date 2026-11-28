@@ -140,7 +140,7 @@
  },
  {
   "id": "c13",
-  "call": "The March 2027 dividend is between COP 225 and 305 a share (point forecast COP 275, dps_forecast.py)",
+  "call": "The March 2027 dividend is between COP 225 and 305 a share (two outcomes: about 2 in 3 at COP 285-305, otherwise COP 220-255; dps_forecast.py)",
   "probability": 0.8,
   "made": "2026-11-28",
   "resolves": "2027-03-31",
@@ -148,8 +148,6 @@
   "status": "open",
   "outcome": "",
   "brier": null,
-  "linked_with": "c5/c11/c13 move together, count once",
-  "point_forecast_cop": 275,
-  "abs_error": null
+  "linked_with": "c5/c11/c13 move together, count once"
  }
 ]

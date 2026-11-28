@@ -1,7 +1,10 @@
 ordinary payouts used (share of profit to shareholders): 2022 64%, 2023 63%, 2024 54%, 2025 64%, 2026 47%, budget 50%
 netting odds 65%; if netted, share of what's owed: all (2023) or two-thirds (2024), 50/50
 
-point forecast (median): COP 292 a share; mean COP 276
+the distribution has two humps, so I don't give a single number (the mean, COP 276, sits where almost nothing lands):
+  high: a payout like 2022, 2023 or 2025 (about 64%), or a top-up to net Ecopetrol S.A.'s whole share; both land here: 66%, COP 288 to 305 (10th-90th)
+  low: a payout like 2024, 2026 or the budget's (47-54%) and no top-up: 34%, COP 218 to 256 (10th-90th)
+  share of outcomes between COP 265 and 285: 1%
 10th-90th percentile: COP 225 to 304; 25th-75th: COP 247 to 300
 P(dividend > COP 200) = 100%
 P(dividend > COP 231) = 83%
