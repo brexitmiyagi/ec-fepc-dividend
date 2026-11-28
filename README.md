@@ -16,6 +16,8 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 
 - `model2.py`: the full driver model. Peso forward and the peso-oil elasticity, the surtax schedule, E&P per barrel, refining off the CME heating oil and RBOB strips, pipelines, ISA, Q4 2026 from October and November prices, the FEPC tracker, 2027-2032, the cash bridge and leverage grid, free cash flow to equity, the three cases, the sum of the parts net of the ISA debt, the target and the rating.
 - `december_scenarios.py`: the December diesel decision three ways and the 2027 fund accrual under each.
+- `valuation_primary.py`: the note's valuation. The EV/EBITDA sum of the parts as the primary method, the Brent the price needs on that method, the cost of equity at 10%, 11.9% and 14%, the dividend model on integrated profit, and the dividend path by year.
+- `politics_event_study.py`: how EC traded the change of government (first round, runoff, inauguration, new board, the fracking speech, the asset-sale report) against the Brent ETF and the LatAm 40 ETF.
 - `tes_trade.py`: the TES 2s15s steepener. BanRep's zero curve (1, 5, 10 years) refitted each month-end to read 2 and 15 years, history and percentile since 2010, carry and roll-down funded at the 12.25% policy rate, DV01 notionals, and the Investing.com par spread as a second source.
 - `build_model_xlsx.py`: the Excel model, now with an integrated three-statement sheet (income statement, cash flow, balance sheet from the reported 30 Sep 2026 balance sheet; the check row is zero) and the EV/EBITDA sum of the parts as the primary valuation method.
 - `fepc_index.py`: the monthly fuel fund index two ways, same-month Gulf Coast spot and a half-month lag, with the miss log against Ecopetrol's reported quarters (results/fepc_index_both.csv, results/fepc_miss_log.csv).
@@ -101,6 +103,10 @@ Every script reads from `data/` relative to its own folder. `results/` has the o
 - Brava's minority holders: the E&P fit is on reported segment EBITDA and I haven't separated what belongs to Brava's other holders.
 
 ## Corrections
+
+- The headline Brent ($109/$99) was solved on the old blend of cash and parts. On the primary method it's $104/$94, HOLD at $101/$91.
+- The dividend model used the segment build's profit; it now uses the integrated three statements in every year and case (valuation_primary.py). Cash value $5.75 at 11.9%, from $6.18.
+- December odds were anchored on the previous government's 2024 climbdown. Revised for the new government's record: full freeze 60%, freeze with private and official vehicles moved 20%, one COP 400 rise 15%, march to parity 5%.
 
 - The note called the 2027 budget's two explanations of the Ecopetrol dividend a contradiction. They may be against different baselines, so the note now just says the budget explains the number two ways.
 - The 2025 dividend basis: the fiscal council's COP 7,786 bn is exactly COP 214 a share times the Nation's 36.38 bn shares. The annex's COP 9.6 tn "girados" doesn't tie to its own table of financial surpluses (21.8 tn, which matches the council's). The miss record uses the council's table throughout.
