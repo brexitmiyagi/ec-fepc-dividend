@@ -1,0 +1,6 @@
+earnings_year,decision_year,payout_pct_company,fepc_ye_cop_tn,ni_local_cop_tn,offset_next_year_cop_tn,gnc_balance_earnings_year_pct_gdp,brent_avg_earnings_year,source_payout,source_fepc,source_gnc
+2021,2022,69,7.8,16.695,0,,70.86,"2Q22 results (280 ordinary + 168 reserve)","4Q21 results",
+2022,2023,73,26.3,33.406,21.576,-5.3,100.93,"2025 20-F 4.7","4Q22 results","MFMP 2024 (Gaceta 910/2024): 2022 balance total -5.3"
+2023,2024,67,20.5,19.062,7.352,-4.3,82.49,"2025 20-F 4.7","4Q23 results","MFMP 2024 (Gaceta 910/2024): 2023 balance total -4.3"
+2024,2025,59,7.6,14.935,0,-6.7,80.52,"2025 20-F","4Q25 results","CARF MFMP 2026 document"
+2025,2026,55.1,3.0,9.029,0,-6.4,69.14,"27 Mar 2026 meeting (121/share)","4Q25 results","CARF MFMP 2026 document"

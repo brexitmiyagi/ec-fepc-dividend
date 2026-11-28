@@ -1,0 +1,5 @@
+year,basis,ep_ni,refining_ni,transport_ni,isa_ni,elim_ni,total_ni,brent_usd,trm_avg,source
+2023,IFRS,10.207,5.354,4.830,0.674,-0.004,21.061,82.49,4324.0,"2025 20-F segment note (XBRL R186), owners of parent"
+2024,IFRS,9.163,-1.408,5.111,0.966,0.009,13.841,80.52,4075.0,"2025 20-F segment note (XBRL R186)"
+2025,IFRS,5.338,-0.419,5.118,0.449,0.002,10.488,69.14,4052.3,"2025 20-F segment note (XBRL R186)"
+2026E,local,7.387,6.472,3.921,0.687,0.000,18.467,96.22,3455.2,"3Q26 results segment tables: 9M NI E&P 5,964, transport 2,995, refining 4,225, ISA by difference 525; Q4 = Q3 (1,423 / 926 / 2,247 / 162)"

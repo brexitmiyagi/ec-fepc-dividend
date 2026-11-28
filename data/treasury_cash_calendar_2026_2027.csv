@@ -1,0 +1,13 @@
+date,event,cop_tn,source
+2026-12-15,FEPC payment to Ecopetrol in TES (Q1 2025 balance),1.555,"Ecopetrol H1 2026 6-K note 7 (Resolution 00368)"
+2027-01-26,TCO maturity (part exchanged in Oct 2026 window),,"Bloomberg Linea 2 Oct and 28 Oct 2026"
+2027-03-04,Q4 results and board dividend proposal (4 Mar in 2026),,"Ecopetrol 2026 calendar"
+2027-03-17,TES UVR 3.30% maturity (COP 8.8 tn bought back in Oct 2026 exchange),,"Bloomberg Linea 2 Oct 2026"
+2027-03-27,Shareholders' meeting votes the dividend (27 Mar in 2026),,"Ecopetrol 2026 meeting"
+2027-04-30,Original 2026 dividend payment deadline (moved to 30 Jun to fit the FEPC schedule),,"Ecopetrol H1 2026 6-K"
+2027-06-30,2026 dividend payment deadline as moved,,"Ecopetrol H1 2026 6-K"
+2027-07-01,TCO maturities July-October 2027 (COP 3.7 tn delivered into them in Oct 2026 exchanges),3.7,"Bloomberg Linea 28 Oct 2026 (Corficolombiana)"
+2027-11-03,TES 5.75% maturity (COP 7.8 tn bought back in Oct 2026 exchange),,"Bloomberg Linea 2 Oct 2026"
+2027-12-31,2027 TES maturities after the 2026 exchanges about COP 18.8 tn (from 42.1),18.8,"Bloomberg Linea 28 Oct 2026 (Corficolombiana)"
+2027-12-31,Ecopetrol dividends to the Nation budgeted for 2027,8.389,"MFMP 2026 / PGN 2027 annex"
+2027-12-31,2026 FEPC deficit the fiscal council expects to be paid in 2027 (not clearly in the MFMP),9.0,"CARF MFMP 2026 document"

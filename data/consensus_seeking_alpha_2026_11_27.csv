@@ -1,0 +1,5 @@
+item,fy2025,fy2026,fy2027,estimates_2027,units,source
+revenue,31.647 (actual),36.266,34.539,11,USD bn,"Seeking Alpha EC estimates API, consensus mean, effective 27 Nov 2026 (read 28 Nov)"
+ebitda,11.973,15.615,14.043,,USD bn,"same"
+eps_normalized,1.3367,2.5747,1.8212,6,USD per ADS,"same"
+dps,1.1325,0.92409,1.1488,,USD per ADS,"same; FY2026 dividend is the one voted March 2027"

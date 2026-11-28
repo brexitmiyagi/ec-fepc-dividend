@@ -1,0 +1,4 @@
+year,cfo,capex_ppe,capex_natural_resources,capex_intangibles,dda,interest_paid,lease_payments,nci_dividends,interest_received,dividends_received,ni_attrib,source
+2023,19801,9350,13964,776,13812,6582,533,2806,1884,482,21061,"2025 20-F consolidated cash flow statement (XBRL R6); NCI dividends 2025 20-F section 4.7.3; NI 2025 20-F"
+2024,45127,9521,10541,866,15197,7526,563,2762,1627,425,13841,"2025 20-F R6 (cross-checked to SEC companyfacts); NCI dividends 2025 20-F 4.7.3"
+2025,33342,9773,10552,502,16107,8199,641,2933,1246,772,10488,"2025 20-F R6; NCI dividends 2025 20-F 4.7.3"

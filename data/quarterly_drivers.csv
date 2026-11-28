@@ -1,0 +1,8 @@
+period,months,ep_ebitda,refining_ebitda,net_prod_kboed,crude_basket_usd,refinery_throughput_kbd,integrated_margin_usd,fepc_accrual,source
+H1-25,2025-01;2025-02;2025-03;2025-04;2025-05;2025-06,13121,1147,750.75,65.8,,,2.427,"3Q26/3Q25 releases (9M less Q3); FEPC from H1 2026 6-K note 24 comparative"
+Q3-25,2025-07;2025-08;2025-09,6242,783,751.2,64.3,428.7,14.3,,"3Q26 release comparatives; 3Q25 release margin"
+Q4-25,2025-10;2025-11;2025-12,4559,770,729.2,59.1,,15.2,,"4Q25 release segment table and tables"
+Q1-26,2026-01;2026-02;2026-03,,1893,,,,,1.181,"refining by difference (H1 4,993 less Q2 3,100); FEPC Q1 = H1 5,999 less Q2"
+Q2-26,2026-04;2026-05;2026-06,,3100,,,438.6,29.8,4.818,"2Q26 release (refining EBITDA COP 3.1 tn, margin 29.8, throughput 439); FEPC = 8.0 - 4.2 + 1.02 TES"
+H1-26,2026-01;2026-02;2026-03;2026-04;2026-05;2026-06,16180,4993,715.5,79.8,,,6.0,"3Q26 release (9M less Q3); H1 6-K FEPC revenue 5,999"
+Q3-26,2026-07;2026-08;2026-09,7403,4125,728.4,82.2,411.8,45.6,4.084,"3Q26 release tables 3,6,8,12-16; FEPC 11.4 - 8.0 + 0.684 TES"

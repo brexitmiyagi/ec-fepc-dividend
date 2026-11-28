@@ -1,0 +1,10 @@
+item,value,unit,date,source
+ecopetrol_2034_ytm,7.980,pct,2026-11-09,"Ecopetrol 6-K 10 Nov 2026 (ex99-1): US$2.0bn 7.875% Notes due 2034, yield 7.980%, Ba2/BB-/BB"
+republic_2032_yield,7.05,pct,2026-10-28,"La Republica 28 Oct 2026: Colombia Yankee tranche US$2.2bn due 2032 at 7.05%"
+republic_2037_yield,7.65,pct,2026-10-28,"La Republica 28 Oct 2026: Colombia Yankee tranche US$2.0bn due 2037 at 7.65%"
+tes_10y,13.18,pct,2026-10-16,"La Republica 21 Oct 2026, Banco de la Republica data: TES 10-year 13.18%"
+colombia_cds_5y,160.34,bp,2026-10-20,"La Republica 21 Oct 2026, Bloomberg"
+ust_7y,4.74,pct,2026-11-25,US Treasury par yield curve
+damodaran_colombia_erp,7.08,pct,2026-01-05,"Damodaran ctryprem.html: Colombia total ERP 7.08% (CRP 2.85%)"
+damodaran_colombia_erp_cds,9.09,pct,2026-01-05,"Damodaran ctryprem.html: Colombia ERP based on sovereign CDS 9.09%"
+fitch_sacp,bbb-,rating,2026-10-20,"Ecopetrol 6-K 20 Oct 2026: Fitch IDR BB, standalone credit profile bbb-"

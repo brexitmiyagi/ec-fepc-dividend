@@ -1,0 +1,12 @@
+item,value,source
+isa_price_cop,25800,"TradingView BVC:ISA close 27 Nov 2026 (La Republica same day range 25,300-26,340)"
+isa_market_cap_cop_tn,28.58,TradingView BVC:ISA
+ecopetrol_isa_stake,0.514,2025 20-F (51.4% of ISA)
+isa_shares_bn,1.10768,"market cap / price"
+ecopetrol_local_price_cop,2385,"TradingView BVC:ECOPETROL close 27 Nov 2026"
+ust_5y,4.74,"US Treasury par yield curve 27 Nov 2026"
+ust_7y,4.82,"US Treasury par yield curve 27 Nov 2026"
+tes_5y,12.93,"La Republica 21 Oct 2026, Banco de la Republica data at 16 Oct"
+ev_ebitda_fwd_ec,4.23,"Seeking Alpha valuation, 28 Nov 2026"
+ev_ebitda_fwd_pbr,2.43,"Seeking Alpha valuation, 28 Nov 2026"
+ev_ebitda_fwd_ypf,2.35,"Seeking Alpha valuation, 28 Nov 2026"

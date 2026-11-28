@@ -1,0 +1,29 @@
+item,value,unit,source
+shares_outstanding,41116694690,shares,2025 20-F Table 68 (31 Mar 2026)
+nation_shares,36384788417,shares,2025 20-F Table 68
+nation_stake,0.8849,fraction,2025 20-F
+dividend_supermajority,0.78,fraction,"2025 20-F 6.2: dividend distribution 'must be approved by a 78% majority of the shares represented'"
+ordinary_payout_policy_low,0.40,fraction,2025 20-F 6.2
+ordinary_payout_policy_high,0.60,fraction,2025 20-F 6.2
+occasional_reserve_mar_2026,21141420537494,COP,"2025 20-F 6.1: occasional reserve approved 27 Mar 2026"
+shares_per_ads,20,shares,Ecopetrol ADS ratio (20 common shares per ADS)
+dividends_paid_to_nation_h1_2026,4274,COP bn,"H1 2026 6-K (9 Nov 2026): 'COP 4,274 billion paid to the controlling shareholder'"
+dividends_paid_to_minorities_h1_2026,573,COP bn,H1 2026 6-K
+fepc_accrual_effect_receivables_h1_2026,13323,COP bn,"H1 2026 6-K: 'COP 13,323 billion increase in trade and other receivables due to FEPC accruals'"
+bond_2034_coupon,7.875,pct,"FWP 9 Nov 2026: US$2,000,000,000 7.875% Notes due 2034"
+bond_2034_ytm,7.980,pct,FWP 9 Nov 2026
+bond_2034_size_usd,2000000000,USD,FWP 9 Nov 2026
+gross_debt_3q26,119.5,COP tn,3Q26 results
+cash_3q26,16.3,COP tn,3Q26 results (incl. COP 3.1 tn from Brava)
+refining_margin_3q26,45.6,USD/bbl,3Q26 results ('quarterly all-time high')
+crude_differential_3q26,-9.1,USD/bbl,3Q26 results (from -3.9 in 3Q25)
+ec_ads_close_2026_11_27,13.48,USD,Seeking Alpha EC quote (1:00 PM close 27 Nov 2026)
+dividend_withholding_nonresident,0.20,fraction,2025 20-F 6.6.1 (dividends from profits taxed at corporate level)
+brent_strip_2027,83.58,USD/bbl,CME Brent settlements 25 Nov 2026 (calendar-2027 average; same data as my Chevron repo)
+brent_strip_2028,73.89,USD/bbl,CME Brent settlements 25 Nov 2026 (calendar-2028 average)
+ust_7y_2026_11_25,4.74,pct,US Treasury par yield curve 25 Nov 2026
+ec_price_change_3m,-18.60,pct,"Seeking Alpha EC momentum page, 28 Nov 2026"
+ec_price_change_1y,36.58,pct,"Seeking Alpha EC momentum page, 28 Nov 2026"
+ec_dividend_yield_ttm,4.82,pct,"Seeking Alpha EC valuation page, 28 Nov 2026"
+ec_dividend_yield_5y_avg,14.39,pct,"Seeking Alpha EC valuation page, 28 Nov 2026"
+ec_dividend_2026_per_ads,0.6495,USD,"Seeking Alpha EC dividends (2026 payment)"
