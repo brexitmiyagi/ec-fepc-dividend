@@ -1,0 +1,6 @@
+year  headline GNC  change in FEPC owed  adjusted
+2022  -5.3%        -1.26pp            -6.6%
+2023  -4.3%        +0.37pp            -3.9%
+2024  -6.7%        +0.75pp            -5.9%
+2025  -6.4%        +0.25pp            -6.2%
+2026  -5.3%        -0.50pp            -5.8%  (CARF headline -7.4% -> adjusted -7.9%)

@@ -1,0 +1,5 @@
+EC EV 226.6 / 2027E EBITDA 56.8 = 3.99x
+ISA EV 71.0 (market cap + net debt 31.2 + own minorities 11.2) / 9.4 = 7.55x
+EC without ISA: EV 161.1 / EBITDA 47.4 = 3.40x
+on the consensus basis (x1.06): 3.6x vs Petrobras 2.43x, YPF 2.35x, Parex 2.46x
+ISA explains 38% of the premium to Petrobras on my numbers

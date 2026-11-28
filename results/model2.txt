@@ -1,0 +1,87 @@
+November to date (EIA daily, 17 days): Brent 95.04, USGC ULSD 4.095, USGC gasoline 2.573
+peso elasticity to Brent 2005-01 to 2026-10: -0.123 (n=261)
+peso elasticity to Brent 2014-01 to 2020-12: -0.160 (n=83)
+peso elasticity to Brent 2021-01 to 2026-10: -0.016 (n=69)
+surtax 2026: Brent 96.2 vs thresholds p30 74.3 / p45 82.1 / p60 87.6 (Oct-2026 dollars) -> 15%
+surtax 2027: Brent 83.6 vs thresholds p30 78.5 / p45 84.9 / p60 88.7 (Oct-2026 dollars) -> 5%
+surtax 2028: Brent 73.9 vs thresholds p30 80.0 / p45 86.3 / p60 91.0 (Oct-2026 dollars) -> 0%
+E&P EBITDA per boe (COP) = -103,861 + 0.769 x crude basket in COP; residuals [-12492, -3134, -1240, 3581, 13284]
+check 9M26: E&P NI model 6.68 before wealth tax vs reported 5.96 (wealth tax about 0.9 tn group-wide in 9M)
+integrated margin = -0.73 + 0.666 x crack index (59% diesel, 41% gasoline, USGC); points [(23.6, 14.3), (23.6, 15.2), (44.6, 29.8), (70.1, 45.6)]
+refining Q3-26 modelled 4.66 vs reported 4.13; scale 0.886
+forward cracks 2027: diesel 52.3, gasoline 22.1, index 39.9 -> margin $25.8
+forward cracks 2028: diesel 37.1, gasoline 21.6, index 30.7 -> margin $19.7
+forward cracks 2029: diesel 30.6, gasoline 22.1, index 27.1 -> margin $17.3
+basis USGC-NYH 2026: diesel -4.3, gasoline +1.8 $/bbl
+FEPC Q1-26 at October producer income (for reference only; fepc_index.py uses each month's): 1.16 vs reported 1.18
+FEPC Q2-26 at October producer income (for reference only; fepc_index.py uses each month's): 4.21 vs reported 4.82
+FEPC Q3-26 at October producer income (for reference only; fepc_index.py uses each month's): 4.00 vs reported 4.08
+official producer income from 2 Oct 2026: ACPM COP 6,296/gal, gasoline COP 10,791/gal (CREG Circulars 358 and 360)
+FEPC Q4-26 tracker: Oct 1.53, Nov 0.93, Dec 0.79 = 3.24; year-end 11.4 + 3.24 - 1.555 (15 Dec TES) = 13.1
+Q4-26: Brent 104.5, TRM 3,354, crack index 46.7 -> margin $30.4; EBITDA E&P 9.78 refining 2.68 transport 2.59 ISA 2.29 = 17.33; NI 5.52
+2026E net income 19.23 (9M 13.71 + Q4 5.52); EBITDA 64.3
+2027: Brent 83.6 TRM 3,657 prod 725 surtax 5% | EBITDA E&P 27.4 ref 9.5 pipe 10.4 ISA 9.4 = 56.8 | NI 17.1 EPS $2.28 | FEPC accrual 8.9
+2028: Brent 73.9 TRM 3,943 prod 718 surtax 0% | EBITDA E&P 23.8 ref 7.2 pipe 11.2 ISA 9.9 = 52.1 | NI 14.5 EPS $1.78 | FEPC accrual 6.0
+2029: Brent 71.1 TRM 4,252 prod 711 surtax 0% | EBITDA E&P 23.5 ref 6.5 pipe 12.1 ISA 10.3 = 52.4 | NI 14.2 EPS $1.62 | FEPC accrual 6.7
+2030: Brent 69.5 TRM 4,584 prod 703 surtax 0% | EBITDA E&P 24.2 ref 7.1 pipe 13.1 ISA 10.8 = 55.1 | NI 15.3 EPS $1.62 | FEPC accrual 0.0
+2031: Brent 68.1 TRM 4,943 prod 696 surtax 0% | EBITDA E&P 25.0 ref 7.8 pipe 14.1 ISA 11.3 = 58.1 | NI 16.5 EPS $1.63 | FEPC accrual 0.0
+2032: Brent 66.7 TRM 5,329 prod 689 surtax 0% | EBITDA E&P 25.7 ref 8.5 pipe 15.2 ISA 11.8 = 61.2 | NI 17.8 EPS $1.62 | FEPC accrual 0.0
+sensitivity 2027: +$1 Brent = EBITDA +0.73 tn, net income +0.44 tn, EPS +0.059 $/ADS (peso moves with oil at the fitted elasticity)
+  holding the peso fixed: EBITDA +0.74, NI +0.45, EPS +0.059
+net debt Sep-26 103.3 -> YE26 100.9; gross/EBITDA 1.82x
+cash bridge 60% payout, Treasury pays prior-year FEPC in TES during the year:
+  2027: FFO 36.4 | FEPC accrued 8.9, collected 13.1 (offset 0.0) | OCF 40.6 | capex -25.0 | minority divs -2.9 | EC dividends in cash -11.5 | FCF +1.1 | net debt 99.7 | gross debt/EBITDA 2.04x | FEPC owed 8.9
+  2028: FFO 33.8 | FEPC accrued 6.0, collected 8.9 (offset 0.0) | OCF 36.7 | capex -25.0 | minority divs -2.9 | EC dividends in cash -9.4 | FCF -0.6 | net debt 100.4 | gross debt/EBITDA 2.24x | FEPC owed 6.0
+cash bridge 60% payout, Nation nets its dividend against the FEPC:
+  2027: FFO 36.4 | FEPC accrued 8.9, collected 13.1 (offset 10.2) | OCF 30.4 | capex -25.0 | minority divs -2.9 | EC dividends in cash -1.3 | FCF +1.1 | net debt 99.7 | gross debt/EBITDA 2.04x | FEPC owed 8.9
+  2028: FFO 33.8 | FEPC accrued 6.0, collected 8.9 (offset 8.3) | OCF 28.4 | capex -25.0 | minority divs -2.9 | EC dividends in cash -1.1 | FCF -0.6 | net debt 100.4 | gross debt/EBITDA 2.24x | FEPC owed 6.0
+cash bridge 60% payout, Treasury pays nothing:
+  2027: FFO 36.4 | FEPC accrued 8.9, collected 0.0 (offset 0.0) | OCF 27.5 | capex -25.0 | minority divs -2.9 | EC dividends in cash -11.5 | FCF -11.9 | net debt 112.8 | gross debt/EBITDA 2.27x | FEPC owed 22.0
+  2028: FFO 33.8 | FEPC accrued 6.0, collected 0.0 (offset 0.0) | OCF 27.8 | capex -25.0 | minority divs -2.9 | EC dividends in cash -9.4 | FCF -9.6 | net debt 122.4 | gross debt/EBITDA 2.66x | FEPC owed 28.0
+FCFE 2027 (FCF before Ecopetrol's own dividend) 12.7 tn = $1.70/ADS vs dividend paid 11.5 tn
+FCFE 2028 (FCF before Ecopetrol's own dividend) 8.8 tn = $1.18/ADS vs dividend paid 9.4 tn
+gross debt/EBITDA by 2027 payout (end-2027 / end-2028), ceiling 2.5x:
+  payout 49%: Treasury pays prior year 2.01x / 2.20x | Treasury pays nothing 2.24x / 2.62x
+  payout 55%: Treasury pays prior year 2.03x / 2.22x | Treasury pays nothing 2.26x / 2.64x
+  payout 60%: Treasury pays prior year 2.04x / 2.24x | Treasury pays nothing 2.27x / 2.66x
+  payout 65%: Treasury pays prior year 2.06x / 2.26x | Treasury pays nothing 2.29x / 2.68x
+  payout 77%: Treasury pays prior year 2.10x / 2.30x | Treasury pays nothing 2.33x / 2.72x
+  payout 92%: Treasury pays prior year 2.15x / 2.36x | Treasury pays nothing 2.38x / 2.78x
+Treasury budget: Nation gets COP 8.389 tn in 2027 -> total dividend 9.48 tn = COP 231/share = 49.3% of my 2026E profit; 60% payout would mean the Treasury expects COP 15.8 tn of profit
+dividends $/ADS: 2027 1.27, 2028 1.18, 2029 0.92, 2030 0.84, 2031 0.84, 2032 0.84
+DDM a year out at 11.90%, terminal growth -2%: $7.19
+price-implied return: 5.39%
+SOTP 2027E (peer P/E 4.67x, pipelines 6.85x = 15 years flat at 11.9%):
+   E&P: 37.8 tn = $5.26
+   Refining: 19.5 tn = $2.71
+   Pipelines: 28.4 tn = $3.95
+   ISA stake at market: 14.7 tn = $2.04
+   total $13.96; less ISA acquisition debt if it sits in the ISA segment (12.7 tn): $12.19
+   ISA segment finance cost 2025: 4.05 tn vs ISA's own interest paid 2.25 tn (20-F) -> the gap is consistent with the acquisition debt sitting there
+peso link since 2021   Bear: Brent -15; 2027 TRM 3,669; NI 2027 10.7, 2028 6.8; DDM a year out $3.35
+peso link since 2021   Base: Brent +0; 2027 TRM 3,657; NI 2027 17.1, 2028 14.5; DDM a year out $7.19
+peso link since 2021   Bull: Brent +15; 2027 TRM 3,648; NI 2027 21.3, 2028 19.9; DDM a year out $10.63
+peso link 2005-2026    Bear: Brent -15; 2027 TRM 3,748; NI 2027 11.3, 2028 7.4; DDM a year out $3.56
+peso link 2005-2026    Base: Brent +0; 2027 TRM 3,657; NI 2027 17.1, 2028 14.5; DDM a year out $7.19
+peso link 2005-2026    Bull: Brent +15; 2027 TRM 3,584; NI 2027 20.6, 2028 19.2; DDM a year out $10.47
+weighted DDM, peso link since 2021, options odds: $6.83
+weighted DDM, peso link since 2021, my 25/50/25: $7.09
+weighted DDM, peso link 2005-2026, options odds: $6.86
+weighted DDM, peso link 2005-2026, my 25/50/25: $7.10
+MAIN: options odds, recent peso link, Treasury-budget payout 49.3%: weighted DDM $6.83; SOTP $12.19; target $8.86; March dividend $1.27; total return -24.8%
+cash value alone (DDM less DIAN) $6.18: -44.7%
+cross-check SOTP $12.19 to $13.96
+house rule: cost of equity 11.90% (median of implied 5.39%, historical 14.39%, CAPM 11.90%); SELL below 6.9%, BUY above 16.9% -> SELL
+  strip +0: 2027 Brent 83.6, target $9.04, return -23.5%
+  strip +5: 2027 Brent 88.6, target $10.09, return -15.7%
+  strip +10: 2027 Brent 93.6, target $10.94, return -9.4%
+  strip +15: 2027 Brent 98.6, target $12.10, return -0.8%
+  strip +20: 2027 Brent 103.6, target $12.84, return +4.7%
+  strip +25: 2027 Brent 108.6, target $13.72, return +11.2%
+Street 2027 EPS $1.82 = my model with the whole strip -8.6 (Brent 75.0)
+Street 2028 EPS $1.5 = my model with the whole strip -4.5 (Brent 69.4)
+grid, DDM a year out ($/ADS), rows terminal growth, columns discount rate:
+  g -4%: 10% $7.50 | 11% $7.04 | 12% $6.64 | 13% $6.29 | 14% $5.97
+  g -2%: 10% $8.22 | 11% $7.64 | 12% $7.15 | 13% $6.72 | 14% $6.34
+  g +0%: 10% $9.23 | 11% $8.46 | 12% $7.82 | 13% $7.28 | 14% $6.82
+  g +2%: 10% $10.73 | 11% $9.64 | 12% $8.77 | 13% $8.05 | 14% $7.45

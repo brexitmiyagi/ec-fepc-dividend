@@ -1,0 +1,16 @@
+FEPC receivable owed to Ecopetrol by the Treasury, COP trillion:
+  2021-12-31:   7.8
+  2022-12-31:  26.3
+  2023-12-31:  20.5
+  2024-12-31:   7.6
+  2025-12-31:   3.0
+  2026-06-30:   8.0
+  2026-09-30:  11.4
+H1 2026 accrual (8.0 - 3.0 + 1.02 paid in TES): 6.02
+9M 2026 accrual: 10.12; paid back in 9M: 1.70 (1.02 in TES in June, 0.684 in TES in September, zero in cash)
+check: 3.0 + 10.12 - 1.70 = 11.42 vs reported 11.4
+9M 2026 net income to Ecopetrol shareholders: 13.71; FEPC accrual is 74% of it (accrual is pre-tax revenue, so this is a size comparison, not a share of profit)
+3Q26 vs 3Q25: EBITDA 12,326 -> 15,871 (+28.8%); operating cash flow 8,878 -> 7,865 (-11.4%); Q3 FEPC accrual 4,100
+cash the other way in H1 2026: dividends paid to the Nation COP 4,274 bn, to minorities COP 573 bn
+so in 9M 2026 Ecopetrol paid the Nation 4.27 tn in cash dividends and got no FEPC cash, only 1.70 tn of TES, while the IOU grew 8.4 tn
+after tax at the 9M effective rate of 37.3%, the FEPC accrual is worth about 6.3 tn of net income, 46% of it

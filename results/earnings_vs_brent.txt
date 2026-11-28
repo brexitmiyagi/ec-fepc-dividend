@@ -1,0 +1,16 @@
+2021: Brent $ 70.86 x TRM  3749.1 = COP   266k/bbl -> profit COP 15.65 tn
+2022: Brent $100.93 x TRM  4251.5 = COP   429k/bbl -> profit COP 31.61 tn
+2023: Brent $ 82.49 x TRM  4324.0 = COP   357k/bbl -> profit COP 21.06 tn
+2024: Brent $ 80.52 x TRM  4075.0 = COP   328k/bbl -> profit COP 13.84 tn
+2025: Brent $ 69.14 x TRM  4052.3 = COP   280k/bbl -> profit COP 10.49 tn
+2026: Brent $ 96.22 x TRM  3455.2 = COP   332k/bbl -> profit COP 18.47 tn
+fit: profit (COP tn) = -19.41 + 0.1142 x Brent in thousand COP/bbl, r2 0.82
+2027 at the strip $83.58 and TRM 3,498: COP 292k/bbl -> profit about COP 14.0 tn
+2028 at the strip $73.89 and TRM 3,498: COP 259k/bbl -> profit about COP 10.1 tn
+residuals (actual minus fit, COP tn):
+  2021: +4.71
+  2022: +2.00
+  2023: -0.27
+  2024: -4.23
+  2025: -2.11
+  2026: -0.10

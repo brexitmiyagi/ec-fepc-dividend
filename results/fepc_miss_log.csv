@@ -1,0 +1,5 @@
+quarter,reported_tn,spot_tn,spot_miss_pct,lagged_tn,lagged_miss_pct,status
+Q1-26,1.181,1.54,30,1.14,-4,in sample
+Q2-26,4.818,4.44,-8,4.95,3,in sample
+Q3-26,4.084,4.11,1,4.01,-2,in sample
+Q4-26,,3.24,,4.35,,"out of sample, reported ~early Mar 2027"

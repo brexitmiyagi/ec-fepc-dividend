@@ -1,0 +1,18 @@
+FEPC owed to Ecopetrol at year-end, % of GDP:
+  2022: 1.7% (MFMP 2024's own figure for the balance paid in 2023)
+  2023: COP 20.5 tn = 1.29% of 2023 GDP  (MFMP: 1.2%)
+  2024: COP 7.6 tn = 0.44% of 2024 GDP
+  2025: COP 3.0 tn = 0.16% of 2025 GDP
+  2026: COP 13.1 tn = 0.65% of 2026 GDP  (estimate)
+Settled without a cash transfer through the budget:
+  2023 dividend_offset: COP 21.576 tn = 1.36% of GDP
+  2024 dividend_offset: COP 7.352 tn = 0.43% of GDP
+  2026 dividend_offset: COP 0.128 tn = 0.01% of GDP
+  2026 tes_payment: COP 3.26 tn = 0.16% of GDP
+2027: fiscal council expects COP 9.0 tn of 2026 FEPC deficit due (0.4% of GDP) and can't see it in the plan;
+      the plan budgets COP 8.389 tn of Ecopetrol dividends. Netting one against the other leaves +0.6 tn.
+      MFMP 2027 deficit 4.5% of GDP; with the FEPC payment added, about 4.9%; the fiscal council's own number is 5.1%.
+2026 year-end FEPC (COP 13.1 tn) vs the GNC deficit the MFMP shows for 2026 (5.3% of GDP = COP 106 tn): 12% of it
+2026 FEPC accrual: reported Q1-Q3 10.08 + Q4 index 3.24 = COP 13.3 tn = 0.66% of GDP;
+      the fiscal council's June estimate was COP 9 tn (0.4%). The 2027 bill is about 4.3 tn (0.22% of GDP) bigger.
+      Netting the budgeted dividend (8.389 tn) still leaves COP 4.9 tn (0.25% of GDP) to pay in cash or TES.

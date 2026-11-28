@@ -1,0 +1,7 @@
+interest grew COP 0.7 tn in 6 months = COP 1.4 tn a year
+at 27.24% simple interest that is the rate on about COP 5.1 tn of tax (assessment incl. penalties 7.8)
+at 26.59% simple interest that is the rate on about COP 5.3 tn of tax (assessment incl. penalties 7.8)
+claim grows about $0.19 an ADS a year; at a 35% chance of losing, the expected cost rises $0.07 an ADS a year
+  claim in 1 year(s) from June 2026: COP 14.8 tn = $2.06 an ADS
+  claim in 2 year(s) from June 2026: COP 16.2 tn = $2.25 an ADS
+  claim in 3 year(s) from June 2026: COP 17.6 tn = $2.45 an ADS

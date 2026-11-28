@@ -1,0 +1,9 @@
+2026 profit if Q4 = Q3 again: COP 18.47 tn
+2026 profit if Q4 = Q2 again: COP 19.81 tn
+base 2026 profit COP 18.47 tn; ADS $13.48; TRM 3,619.02
+  2026-style payout (55%, no offset)             payout   55%  COP  247/sh  $1.37/ADS  yield 10.1% gross,  8.1% after 20% withholding  | Ecopetrol cash out if Nation nets: COP 1.17 tn
+  top of the 40-60% policy                       payout   60%  COP  269/sh  $1.49/ADS  yield 11.0% gross,  8.8% after 20% withholding  | Ecopetrol cash out if Nation nets: COP 1.28 tn
+  2023-style payout (73% of local profit)        payout   73%  COP  328/sh  $1.81/ADS  yield 13.4% gross, 10.8% after 20% withholding  | Ecopetrol cash out if Nation nets: COP 1.55 tn
+  Nation nets a FEPC of COP 12.7 tn in full      payout   78%  COP  349/sh  $1.93/ADS  yield 14.3% gross, 11.4% after 20% withholding  | Ecopetrol cash out if Nation nets: COP 1.65 tn
+  Nation nets a FEPC of COP 15.0 tn in full      payout   92%  COP  412/sh  $2.28/ADS  yield 16.9% gross, 13.5% after 20% withholding  | Ecopetrol cash out if Nation nets: COP 1.95 tn
+  Nation nets a FEPC of COP 18.2 tn in full      payout  111%  COP  500/sh  $2.76/ADS  yield 20.5% gross, 16.4% after 20% withholding  | Ecopetrol cash out if Nation nets: COP 2.37 tn

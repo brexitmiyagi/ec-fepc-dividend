@@ -1,0 +1,6 @@
+Republic of Colombia dollar yield for 2034, interpolated from October's 2032 and 2037 Yankees: 7.29%
+Ecopetrol 2034 notes: 7.98%, spread to the Republic about 69 bp
+CAPM, beta 1: UST 7y 4.74% + Damodaran Colombia ERP 7.08% = 11.82%; on the CDS-based ERP 9.09% = 13.83%
+FEPC COP 11.4 tn interest-free, priced at TES 10y 13.18%: COP 1.50 tn a year = $0.21 per ADS
+FEPC COP 11.4 tn interest-free, priced at Ecopetrol's 2034 dollar notes 7.98%: COP 0.91 tn a year = $0.13 per ADS
+CARF, +$1 Brent in 2027: revenue +442 bn (dividends +244, tax +198), FEPC +420 bn, net +22 bn; FEPC eats 95% of the gain and 1.72x the extra dividend

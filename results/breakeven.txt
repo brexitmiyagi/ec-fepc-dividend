@@ -1,0 +1,10 @@
+at 7.98%: $1.08/ADS a year forever -> COP 14.1 tn profit at 55% payout -> Brent COP 293k/bbl = $84 at today's peso
+at 10.98%: $1.48/ADS a year forever -> COP 19.4 tn profit at 55% payout -> Brent COP 339k/bbl = $97 at today's peso
+at 12.98%: $1.75/ADS a year forever -> COP 22.9 tn profit at 55% payout -> Brent COP 370k/bbl = $106 at today's peso
+profit history (COP tn) for comparison:
+   2021: COP 15.6 tn
+   2022: COP 31.6 tn
+   2023: COP 21.1 tn
+   2024: COP 13.8 tn
+   2025: COP 10.5 tn
+   2026: COP 18.5 tn (9M actual plus Q3 again)

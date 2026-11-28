@@ -1,0 +1,9 @@
+decay 0.4: 2026-11-20 zero 2Y 12.60%, 15Y 13.36%, 2s15s 76bp; percentile since 2010 (monthly) 8%; median 218bp, 10th 83, 90th 360; zero-curve target 135 sits at 23%, stop 35 at 3%
+decay 0.6: 2026-11-20 zero 2Y 12.55%, 15Y 13.31%, 2s15s 76bp; percentile since 2010 (monthly) 8%; median 218bp, 10th 82, 90th 359; zero-curve target 135 sits at 23%, stop 35 at 3%
+decay 0.8: 2026-11-20 zero 2Y 12.49%, 15Y 13.29%, 2s15s 79bp; percentile since 2010 (monthly) 8%; median 224bp, 10th 87, 90th 371; zero-curve target 135 sits at 22%, stop 35 at 3%
+
+zero-curve carry +9.1bp a year (+2.3bp a quarter), roll-down -0.2bp a quarter
+par-bond carry (Investing yields, durations 1.68 and 6.36) -13.1bp a year (-3.3bp a quarter)
+Investing.com par 2s15s on 27 Nov: 101bp; BanRep zero 2s15s on 20 Nov: 76bp (different date and par vs zero)
+DV01-neutral at COP 10m/bp a leg: buy about COP 56bn of 2Y, sell about COP 7.6bn of 15Y (zero durations 1.78, 13.24); with par durations COP 59bn and 15.7bn
+three-month change in 2s15s since 2010: s.d. 65bp. Target is +59bp (0.9 s.d.), stop -41bp (0.6 s.d.)

@@ -1,0 +1,9 @@
+year paid | FEPC owed at prior year-end (tn) | dividend per share | payout of prior-year profit | Nation dividend offset vs FEPC (tn)
+  2022 |   7.8 | COP  448 |  110% |   n/a
+  2023 |  26.3 | COP  593 |   73% | 21.58
+  2024 |  20.5 | COP  311 |   67% |  7.35
+  2025 |   7.6 | COP  214 |   59% |  0.00
+  2026 |   3.0 | COP  121 |   55% |  0.00
+2022: COP 168 of the 448 was an extraordinary dividend out of the occasional reserve, requested by the Ministry of Finance as part of settling the FEPC
+2023: COP 106 of the 593 was extraordinary; COP 21,576 bn of the Nation's dividend was netted against the FEPC, which is 89% of everything paid
+2026: the board proposed COP 110 (50.1% of 2025 local profit of COP 9,029 bn) on 4 Mar 2026; the meeting on 27 Mar voted COP 121 (55.1%)

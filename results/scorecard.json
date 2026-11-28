@@ -1,0 +1,112 @@
+[
+ {
+  "id": "c1",
+  "call": "The 15 December FEPC payment to Ecopetrol (COP 1.555 trillion, Resolution 00368) is settled in TES, not cash",
+  "probability": 0.85,
+  "made": "2026-11-28",
+  "resolves": "2026-12-15",
+  "checked_against": "Ministry resolution / Ecopetrol 6-K",
+  "status": "open",
+  "outcome": "",
+  "brier": null
+ },
+ {
+  "id": "c2",
+  "call": "The December fuel decision leaves diesel producer income at COP 6,296 a gallon (no rise)",
+  "probability": 0.55,
+  "made": "2026-11-28",
+  "resolves": "2026-12-31",
+  "checked_against": "CREG December circular",
+  "status": "open",
+  "outcome": "",
+  "brier": null
+ },
+ {
+  "id": "c3",
+  "call": "Ecopetrol reports a Q4 2026 FEPC accrual above COP 2.5 trillion (my index: 3.24 spot, 4.35 lagged)",
+  "probability": 0.8,
+  "made": "2026-11-28",
+  "resolves": "2027-03-05",
+  "checked_against": "Ecopetrol Q4 2026 results",
+  "status": "open",
+  "outcome": "",
+  "brier": null
+ },
+ {
+  "id": "c4",
+  "call": "The FEPC receivable ends 2026 above COP 12 trillion (assumes the 1.555 trillion 15 December payment and no other)",
+  "probability": 0.7,
+  "made": "2026-11-28",
+  "resolves": "2027-03-05",
+  "checked_against": "Ecopetrol Q4 2026 results",
+  "status": "open",
+  "outcome": "",
+  "brier": null
+ },
+ {
+  "id": "c5",
+  "call": "The March 2027 dividend is between COP 200 and 280 a share (Treasury budget: 231)",
+  "probability": 0.65,
+  "made": "2026-11-28",
+  "resolves": "2027-03-31",
+  "checked_against": "Ecopetrol shareholders\u2019 meeting",
+  "status": "open",
+  "outcome": "",
+  "brier": null
+ },
+ {
+  "id": "c6",
+  "call": "Diesel producer income is still below import parity on 31 March 2027",
+  "probability": 0.95,
+  "made": "2026-11-28",
+  "resolves": "2027-03-31",
+  "checked_against": "CREG circulars vs Gulf Coast spot",
+  "status": "open",
+  "outcome": "",
+  "brier": null
+ },
+ {
+  "id": "c7",
+  "call": "TES 2s15s wider than 101bp on 31 March 2027 (Investing.com par; entry 27 Nov, target 160, stop 60)",
+  "probability": 0.55,
+  "made": "2026-11-28",
+  "resolves": "2027-03-31",
+  "checked_against": "Investing.com 2Y and 15Y TES closes; BanRep zero curve as check",
+  "status": "open",
+  "outcome": "",
+  "brier": null
+ },
+ {
+  "id": "c8",
+  "call": "The Ministry reports a 2026 FEPC net position above COP 9.6 trillion (the 2027 budget\u2019s figure)",
+  "probability": 0.7,
+  "made": "2026-11-28",
+  "resolves": "2027-06-30",
+  "checked_against": "MFMP 2027",
+  "status": "open",
+  "outcome": "",
+  "brier": null
+ },
+ {
+  "id": "c9",
+  "call": "Ecopetrol (EC) returns less than 6.9% including dividends over 12 months from $13.48 (SELL, value about $9)",
+  "probability": 0.65,
+  "made": "2026-11-28",
+  "resolves": "2027-11-28",
+  "checked_against": "EC ADS price plus dividends",
+  "status": "open",
+  "outcome": "",
+  "brier": null
+ },
+ {
+  "id": "c10",
+  "call": "Ecopetrol\u2019s 2027 FEPC accrual is above COP 3 trillion, the top of management\u2019s 1-3 trillion guide at $72 Brent",
+  "probability": 0.65,
+  "made": "2026-11-28",
+  "resolves": "2028-03-05",
+  "checked_against": "Ecopetrol Q4 2027 results",
+  "status": "open",
+  "outcome": "",
+  "brier": null
+ }
+]

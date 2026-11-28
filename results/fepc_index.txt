@@ -1,0 +1,27 @@
+delivery adder fitted on three quarters: COP 28,000 a barrel ($7.9 at TRM 3,550)
+  Q1: index 1.54 vs reported 1.18  (+30%)
+  Q2: index 4.44 vs reported 4.82  (-8%)
+  Q3: index 4.11 vs reported 4.08  (+1%)
+  with no adder: Q1 0.92, Q2 3.81, Q3 3.48
+month, USGC diesel $/gal, gasoline $/gal, TRM, gasoline IP, ACPM IP (COP/gal), diesel gap, gasoline gap, total (COP tn)
+  2026-01  2.111  2.050  3,693  10,919  6,021  +0.36  -0.46  -0.10
+  2026-02  2.302  1.974  3,679  10,349  5,975  +0.42  -0.38  +0.05
+  2026-03  3.832  2.869  3,715  9,874  5,870  +1.34  +0.25  +1.59
+  2026-04  3.915  3.240  3,614  10,299  5,933  +1.27  +0.34  +1.62
+  2026-05  3.862  3.491  3,719  10,716  6,034  +1.33  +0.50  +1.84
+  2026-06  3.357  3.012  3,497  10,760  6,045  +0.91  +0.07  +0.99
+  2026-07  3.873  3.277  3,272  10,760  6,045  +1.08  +0.11  +1.19
+  2026-08  4.208  3.323  3,127  10,768  6,059  +1.15  +0.05  +1.20
+  2026-09  4.886  3.732  3,184  10,840  6,192  +1.44  +0.28  +1.72
+  2026-10  4.780  3.341  3,199  10,792  6,296  +1.43  +0.10  +1.53
+  2026-11  4.095  2.573  3,366  10,791  6,296  +1.17  -0.24  +0.93
+  2026-12  3.601  2.485  3,498  10,791  6,296  +1.03  -0.25  +0.79
+Q4-26 index: 3.24; year-end receivable 11.4 + 3.24 - 1.555 TES = 13.1
+November diesel import parity about COP 14,449/gal vs ACPM producer income 6,296: gap 8,153/gal (+129%)
+November gasoline parity about COP 9,325/gal vs producer income 10,791: gap -1,466/gal
+
+lagged version: adder COP 47,750 a barrel
+  Q1: index 1.14 vs reported 1.18  (-4%)
+  Q2: index 4.95 vs reported 4.82  (+3%)
+  Q3: index 4.01 vs reported 4.08  (-2%)
+Q4-26 lagged index: 4.35; year-end receivable 14.2; 2026 accrual 14.44 vs spot version 13.33

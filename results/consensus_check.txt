@@ -1,0 +1,3 @@
+2026: mine $2.60 per ADS (COP 18.47 tn at TRM 3,455) vs consensus $2.57 (3 analysts)
+2027: mine $1.95 per ADS (COP 14.0 tn at TRM 3,498) vs consensus $1.82 (6 analysts)
+2028: mine $1.40 per ADS (COP 10.1 tn at TRM 3,498) vs consensus $1.50 (6 analysts)

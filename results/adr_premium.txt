@@ -1,0 +1,4 @@
+weeks 52: mean premium -0.3%, median -0.1%, positive in 24 of 52
+  Dec 25 to May 26: mean +0.0%
+  Jun to Nov 26: mean -0.6%
+last 6 weeks: 2026-10-23 +1.4%, 2026-10-30 -2.1%, 2026-11-06 -3.5%, 2026-11-13 -0.5%, 2026-11-20 -1.5%, 2026-11-27 +3.3%

@@ -1,0 +1,10 @@
+2027 import parity at the strip: diesel COP 12,496/gal, gasoline COP 9,866/gal (producer income 6,296 / 10,791)
+Frozen                           p=55%: avg 2027 diesel producer income COP 6,296 -> 2027 accrual COP 8.9 tn (0.42% of GDP); Ecopetrol gross debt/EBITDA end-2027 about 2.01x
+One COP 400 rise in December     p=35%: avg 2027 diesel producer income COP 6,696 -> 2027 accrual COP 8.2 tn (0.39% of GDP); Ecopetrol gross debt/EBITDA end-2027 about 2.00x
+COP 400 a month toward parity    p=10%: avg 2027 diesel producer income COP 9,296 -> 2027 accrual COP 3.7 tn (0.17% of GDP); Ecopetrol gross debt/EBITDA end-2027 about 1.92x
+probability-weighted 2027 accrual COP 8.2 tn. Plan assumes the fund runs a 0.3% of GDP surplus in 2027.
+The 2026 bill due in 2027 (Ecopetrol-calibrated) is about COP 13.3 tn; the budgeted dividend is COP 8.389 tn; netting leaves COP 4.9 tn for cash or TES.
+At USD 72 Brent (strip scaled from 83.6), prices frozen: diesel parity COP 10,805, gasoline 8,613; 2027 accrual COP 3.5 tn vs management's 1-3
+  Brent 60: accrual -2.2 tn
+  Brent 65: accrual 0.1 tn
+  Brent 72: accrual 3.5 tn

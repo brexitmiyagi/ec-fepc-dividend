@@ -1,0 +1,5 @@
+EC: 2026 5.2x, 2027 7.4x, 2028 9.0x
+PBR: 2026 3.5x, 2027 4.0x, 2028 4.8x
+YPF: 2026 3.7x, 2027 5.3x, 2028 4.1x
+EC at PBR's 2027 multiple (4.05x on EC's $1.82): $7.37
+EC at YPF's 2027 multiple (5.28x on EC's $1.82): $9.61

@@ -1,0 +1,6 @@
+blend: earns the cost of equity 11.9% with the strip +25.4 -> 2027 Brent $109, 2028 $99
+blend: earns the SELL line 6.9% with the strip +21.4 -> 2027 Brent $105, 2028 $95
+cash : earns the cost of equity 11.9% with the strip +39.8 -> 2027 Brent $123, 2028 $114
+cash : earns the SELL line 6.9% with the strip +36.4 -> 2027 Brent $120, 2028 $110
+parts: earns the cost of equity 11.9% with the strip +13.3 -> 2027 Brent $97, 2028 $87
+parts: earns the SELL line 6.9% with the strip +10.4 -> 2027 Brent $94, 2028 $84

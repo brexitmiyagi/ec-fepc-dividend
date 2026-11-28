@@ -1,0 +1,19 @@
+2027 dividend at 60% of COP 18.47 tn: $1.54 per ADS; 2028 at 55% of COP 14.0 tn: $1.07
+mid-cycle profit, 2024-25 average: COP 12.16 tn
+flat after 2028 on strip 2028, COP 10.1 tn: dividend $0.77, price-implied return 6.4%
+    at 10.98%: 12-month target $7.77, plus $1.54 dividend = -30.9%
+    at 11.82%: 12-month target $7.27, plus $1.54 dividend = -34.6%
+    at 13.83%: 12-month target $6.32, plus $1.54 dividend = -41.7%
+flat after 2028 on 2024-25 average, COP 12.2 tn: dividend $0.93, price-implied return 7.6%
+    at 10.98%: 12-month target $9.15, plus $1.54 dividend = -20.7%
+    at 11.82%: 12-month target $8.55, plus $1.54 dividend = -25.1%
+    at 13.83%: 12-month target $7.40, plus $1.54 dividend = -33.7%
+flat after 2028 on strip 2027, COP 14.0 tn: dividend $1.07, price-implied return 8.6%
+    at 10.98%: 12-month target $10.38, plus $1.54 dividend = -11.6%
+    at 11.82%: 12-month target $9.69, plus $1.54 dividend = -16.7%
+    at 13.83%: 12-month target $8.37, plus $1.54 dividend = -26.5%
+price-implied return if the Nation nets COP 15 tn of FEPC (2027 dividend at 92%): 8.1%
+consensus EPS case at 10.98%: 12-month target $8.17, plus $1.54 = -28.0%
+consensus EPS case at 11.82%: 12-month target $7.63, plus $1.54 = -32.0%
+consensus EPS case at 13.83%: 12-month target $6.61, plus $1.54 = -39.5%
+published target: $9.15 less 35% x $1.86 DIAN = $8.50; with the $1.54 dividend that's -25.5%

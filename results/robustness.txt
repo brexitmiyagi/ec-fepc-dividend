@@ -1,0 +1,19 @@
+SELL line 6.9%. Columns: cash-only, parts-only, half each (target), returns incl. March dividend
+options 40/27/34  -2%   budget 49% peso 2021-26: March $1.27 | cash $6.18 (-45%) parts $11.54 (-5%) target $8.86 (-25%) -> SELL
+options 40/27/34  -2%   budget 49% peso 2005-26: March $1.27 | cash $6.21 (-44%) parts $11.54 (-5%) target $8.88 (-25%) -> SELL
+options 40/27/34  -2%   60%        peso 2021-26: March $1.55 | cash $6.18 (-43%) parts $11.54 (-3%) target $8.86 (-23%) -> SELL
+options 40/27/34  -2%   60%        peso 2005-26: March $1.55 | cash $6.21 (-42%) parts $11.54 (-3%) target $8.88 (-23%) -> SELL
+options 40/27/34  flat  budget 49% peso 2021-26: March $1.27 | cash $6.85 (-40%) parts $11.54 (-5%) target $9.19 (-22%) -> SELL
+options 40/27/34  flat  budget 49% peso 2005-26: March $1.27 | cash $6.88 (-40%) parts $11.54 (-5%) target $9.21 (-22%) -> SELL
+options 40/27/34  flat  60%        peso 2021-26: March $1.55 | cash $6.85 (-38%) parts $11.54 (-3%) target $9.19 (-20%) -> SELL
+options 40/27/34  flat  60%        peso 2005-26: March $1.55 | cash $6.88 (-37%) parts $11.54 (-3%) target $9.21 (-20%) -> SELL
+mine 25/50/25     -2%   budget 49% peso 2021-26: March $1.27 | cash $6.44 (-43%) parts $11.54 (-5%) target $8.99 (-24%) -> SELL
+mine 25/50/25     -2%   budget 49% peso 2005-26: March $1.27 | cash $6.45 (-43%) parts $11.54 (-5%) target $9.00 (-24%) -> SELL
+mine 25/50/25     -2%   60%        peso 2021-26: March $1.55 | cash $6.44 (-41%) parts $11.54 (-3%) target $8.99 (-22%) -> SELL
+mine 25/50/25     -2%   60%        peso 2005-26: March $1.55 | cash $6.45 (-41%) parts $11.54 (-3%) target $9.00 (-22%) -> SELL
+mine 25/50/25     flat  budget 49% peso 2021-26: March $1.27 | cash $7.13 (-38%) parts $11.54 (-5%) target $9.33 (-21%) -> SELL
+mine 25/50/25     flat  budget 49% peso 2005-26: March $1.27 | cash $7.14 (-38%) parts $11.54 (-5%) target $9.34 (-21%) -> SELL
+mine 25/50/25     flat  60%        peso 2021-26: March $1.55 | cash $7.13 (-36%) parts $11.54 (-3%) target $9.33 (-19%) -> SELL
+mine 25/50/25     flat  60%        peso 2005-26: March $1.55 | cash $7.14 (-36%) parts $11.54 (-3%) target $9.34 (-19%) -> SELL
+targets across all 16: $8.86 to $9.34; returns: cash-only -45% to -36%, parts-only -5% to -3%, blend -25% to -19%
+every row below the SELL line on all three methods: True

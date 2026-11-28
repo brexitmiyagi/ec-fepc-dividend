@@ -1,0 +1,6 @@
+ISA net debt 31.2 tn (own statements); ISA EV 71.0 tn
+ex-ISA EV 133.1 - ex-ISA net debt 70.1 - other minorities 8.8 + 51.4% of ISA at market 14.7
+equity 68.9 tn = $9.58/ADS, after DIAN $8.93
+  if other minorities are 4.8 (purchase accounting shifts the ISA share): $9.49 after DIAN
+  if other minorities are 12.8 (purchase accounting shifts the ISA share): $8.38 after DIAN
+P/E basis (model2.py): $11.54 after DIAN.
